@@ -1,10 +1,15 @@
 {
-  "version": "0.13.0",
-  "file": "editions/Quire_0.13.0_amd64.deb",
-  "sha256": "582286339b14bd8c0927b5c677f58d2a4f0a886679d691f3bc81e589f5d8f9e1",
-  "notes": "### Added\n- **Whole chapter as one text** (Ctrl Shift O, the **Whole chapter** button under a scene's title, or Ctrl K):\n  - Read and edit a chapter's scenes as one continuous text. Each scene still saves to its own file.\n  - Scenes are separated by a divider showing the scene's title and word count. Dividers can't be typed into or deleted, so scenes never run into each other.\n  - Click a scene's title in a divider to open that scene on its own.\n  - The binder and Inspector follow the scene your cursor is in.\n  - Click a chapter in the binder while this is on and you get its text instead of its worksheet.\n- **Split a scene** at the cursor (Ctrl Shift K, the margin **+** menu, or Ctrl K). The rest becomes a new scene right after it, with the same POV, status and label. Highlight words first and right-click to use them as the new scene's title.\n- **Merge scenes**: right-click a scene → **Merge with** the next one, or select several and merge them. The merged scenes go to the Trash, so nothing is lost. A version of the first scene is saved before each split or merge.\n- **Duplicate** a scene or a whole chapter (right-click → Duplicate, or Ctrl K). Comments stay with the original.\n- **Select several binder items**: Ctrl click to add or remove one, Shift click (or Shift ↑ ↓) for a run. Then:\n  - Drag them all at once, in order, or Delete to trash them all.\n  - Right-click to merge them, include or exclude them from compile, or set their status or label.\n  - Esc clears the selection.\n\n### Changed\n- Typing no longer slows down as the book grows. In a 100,000-word book, Quire's own work per keystroke dropped from about 6.6 ms to under 0.5 ms. Ink-mark counts and other whole-book panels now update a moment after you stop typing.",
+  "version": "0.14.0",
+  "file": "editions/Quire_0.14.0_amd64.deb",
+  "sha256": "0e7fc5609031da918b8aa309ebf37552ceb03d57f392814c3a2e722d06061626",
+  "notes": "### Added\n- **Front and back matter in EPUB and Word books.** The copyright page, dedication, epigraph, acknowledgments, About the Author and Also by now go into the EPUB and the Word book layout too, not only Book View and the PDF.\n  - **EPUB:** each matter page is its own section, marked so e-readers know what it is. The copyright, dedication and epigraph stay out of the contents and print no heading.\n  - **Word:** the copyright sits on the back of the title page, and the dedication and epigraph start on right-hand pages, with no running heads or page numbers.\n  - Manuscript formats for agents still leave matter out, as they should.\n- **Series details in EPUBs**: the subtitle, the series name and the book's number in the series go into the ebook's details, where stores and e-readers look for them.\n- **Plan view:**\n  - **Columns** (Outline): choose which columns to show.\n  - **Sort by any column**: click a heading, and click again to reverse. Sorting only changes the view, never the binder order, and dragging pauses while sorted. **Binder order** goes back.\n  - **Card sizes** on the corkboard: S, M or L.\n  - Chapters left out of compile are struck through and marked **Not in compile**.\n  - Plan remembers these choices.\n\n### Changed\n- The EPUB title page is centered, with the subtitle in italics and the author in small caps.\n\n### Fixed\n- Checked \"title on its own page\" chapter openers in the PDF: each opener lands on a right-hand page, a blank page is added where needed, and the PDF's page count matches Book View.",
   "date": "2026-12-18",
   "history": [
+    {
+      "version": "0.14.0",
+      "date": "2026-12-18",
+      "notes": "### Added\n- **Front and back matter in EPUB and Word books.** The copyright page, dedication, epigraph, acknowledgments, About the Author and Also by now go into the EPUB and the Word book layout too, not only Book View and the PDF.\n  - **EPUB:** each matter page is its own section, marked so e-readers know what it is. The copyright, dedication and epigraph stay out of the contents and print no heading.\n  - **Word:** the copyright sits on the back of the title page, and the dedication and epigraph start on right-hand pages, with no running heads or page numbers.\n  - Manuscript formats for agents still leave matter out, as they should.\n- **Series details in EPUBs**: the subtitle, the series name and the book's number in the series go into the ebook's details, where stores and e-readers look for them.\n- **Plan view:**\n  - **Columns** (Outline): choose which columns to show.\n  - **Sort by any column**: click a heading, and click again to reverse. Sorting only changes the view, never the binder order, and dragging pauses while sorted. **Binder order** goes back.\n  - **Card sizes** on the corkboard: S, M or L.\n  - Chapters left out of compile are struck through and marked **Not in compile**.\n  - Plan remembers these choices.\n\n### Changed\n- The EPUB title page is centered, with the subtitle in italics and the author in small caps.\n\n### Fixed\n- Checked \"title on its own page\" chapter openers in the PDF: each opener lands on a right-hand page, a blank page is added where needed, and the PDF's page count matches Book View."
+    },
     {
       "version": "0.13.0",
       "date": "2026-12-18",
@@ -99,11 +104,6 @@
       "version": "0.4.2",
       "date": "2026-12-18",
       "notes": "### Added\n- **Interface size** in Settings → Appearance. Auto fits your screen (125% on a 2560-wide monitor). Ctrl + and Ctrl − change it anywhere; Ctrl 0 goes back to Auto.\n- Canon entries have **Canon · Modify · Later · Discuss · Cut · Clear** buttons to rule the current line.\n\n### Changed\n- Canon entry pages use the full width with larger text, fields and menus.\n\n### Fixed\n- Alt+L selected the whole line instead of marking it Later."
-    },
-    {
-      "version": "0.4.1",
-      "date": "2026-12-18",
-      "notes": "### Added\n- Quire updates itself. When a new version is published, an **Update** button appears in the top bar; it downloads, verifies and installs the update, then restarts Quire. Settings → Updates shows the current version and release notes."
     }
   ]
 }

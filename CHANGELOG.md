@@ -2,6 +2,27 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.14.0 — 2026-12-18
+
+### Added
+- **Front and back matter in EPUB and Word books.** The copyright page, dedication, epigraph, acknowledgments, About the Author and Also by now go into the EPUB and the Word book layout too, not only Book View and the PDF.
+  - **EPUB:** each matter page is its own section, marked so e-readers know what it is. The copyright, dedication and epigraph stay out of the contents and print no heading.
+  - **Word:** the copyright sits on the back of the title page, and the dedication and epigraph start on right-hand pages, with no running heads or page numbers.
+  - Manuscript formats for agents still leave matter out, as they should.
+- **Series details in EPUBs**: the subtitle, the series name and the book's number in the series go into the ebook's details, where stores and e-readers look for them.
+- **Plan view:**
+  - **Columns** (Outline): choose which columns to show.
+  - **Sort by any column**: click a heading, and click again to reverse. Sorting only changes the view, never the binder order, and dragging pauses while sorted. **Binder order** goes back.
+  - **Card sizes** on the corkboard: S, M or L.
+  - Chapters left out of compile are struck through and marked **Not in compile**.
+  - Plan remembers these choices.
+
+### Changed
+- The EPUB title page is centered, with the subtitle in italics and the author in small caps.
+
+### Fixed
+- Checked "title on its own page" chapter openers in the PDF: each opener lands on a right-hand page, a blank page is added where needed, and the PDF's page count matches Book View.
+
 ## 0.13.0 — 2026-12-18
 
 ### Added
