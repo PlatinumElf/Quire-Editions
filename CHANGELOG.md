@@ -2,7 +2,19 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.7.0 — 2026-12-18
+## 0.7.1 — 2026-12-18
+
+### Added
+- **Properties window.** The ⓘ beside the book title opens a Windows XP–style Properties window with **General** (type, location, word count, chapters, scenes, canon entries, created and modified), **Series** (in a series) and **Book** tabs. Changes wait for **OK** or **Apply**; **Cancel** throws them away. Drag it by its title bar.
+- **Genre presets** for books and series, with Other… for anything else.
+- Settings → **Project**: the project's type, folder and canon; Make this a series; Ink meanings; chapter worksheet defaults (new chapters on or off, or every chapter at once); export defaults (scene break, chapters on right-hand pages, keep ink); and how often automatic snapshots are taken.
+
+### Changed
+- Book and series details moved out of Settings into the Properties window. Settings is now **Project**, **Canon**, **Editor**, **Appearance** and **Updates**.
+- One clean ⓘ icon beside the title; the extra ones in the binder and the Canon view are gone.
+- Tagging a name now says when it couldn't go on a worksheet, and why (the scene isn't in a chapter, it's a Notes page, or the chapter's worksheet is off).
+
+ — 2026-12-18
 
 ### Added
 - **Series and Standalone projects.** New projects start by choosing one:
