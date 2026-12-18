@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
-  "file": "editions/Quire_0.4.1_amd64.deb",
-  "sha256": "7a3ce3da0fa356a9e99666610fcfe4531c5c3b703b71fac4934bc1511eb7e795",
-  "notes": "Quire now updates itself. When a new version is published, an Update button appears in the top bar: one click downloads it, checks it and installs it, then you restart Quire.",
+  "version": "0.4.2",
+  "file": "editions/Quire_0.4.2_amd64.deb",
+  "sha256": "9452dfca7724cc5dcb056c185b9a49f696342b487e5bbf28f9d9d21c9cbc77db",
+  "notes": "Bigger, roomier interface. Settings \u2192 Appearance has a new Interface size (Auto fits your screen; Ctrl + / Ctrl \u2212 / Ctrl 0 change it anywhere). Canon entries use the full width with larger text, and have Canon / Modify / Later / Discuss / Cut buttons to rule a line. Fixed: Alt+L selected the line instead of marking it Later.",
   "date": "2026-12-18"
 }
