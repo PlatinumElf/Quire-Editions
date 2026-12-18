@@ -2,6 +2,29 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.11.0 — 2026-12-18
+
+### Added
+- **Front and back matter** (Book View → Page Setup → Front and back matter…, or Ctrl K → "front"):
+  - Before the story: title page (with subtitle and "Book One of …" for series books), copyright page, dedication, epigraph, and contents.
+  - The copyright page uses standard wording kept current, with your ISBN; you can write your own instead.
+  - The contents page fills in its page numbers in Book View and the PDF.
+  - After the story: acknowledgments, about the author, and "Also by", which fills itself from your series.
+  - Each page lands on the side a printed book puts it, and anything left empty is left out. Matter pages carry no running heads or page numbers.
+- **Automatic blank pages**, so the story, chapters, dedication and other right-hand pages start on the right and the copyright sits on the back of the title page. Book View labels each blank page with the reason; the label never prints.
+- **Chapter openers** (Page Setup → Chapters):
+  - Title above the text (the default, and the most common), or title on its own page.
+  - Headings can show the chapter's title, a number, or a number then the title. Numbers can be 1, One, Chapter 1, Chapter One or I.
+- **Typeset cover placeholder** in Book View, with title, subtitle, series line and author, until you have art. It isn't part of the PDF.
+- **Made for** (Page Setup):
+  - **Print** (the default): blank pages and the right-hand rule.
+  - **Ebook**: no blank pages, and Compile makes an EPUB.
+  - **Agents**: Compile makes a standard manuscript Word file.
+- **Inside margin advice** in Page Setup, from the book's current page count, with a one-click fix when it's too narrow.
+
+### Changed
+- PDFs from Book View and Compile include the front and back matter and match Book View page for page.
+
 ## 0.10.0 — 2026-12-18
 
 ### Added
