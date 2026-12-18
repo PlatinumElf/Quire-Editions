@@ -2,7 +2,27 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.6.1 — 2026-12-18
+## 0.6.2 — 2026-12-18
+
+### Added
+- **Tag as** in the highlight bar: highlight a name in a scene and add it to the canon and the chapter's worksheet without right-clicking.
+- **Eight more fonts**: Crimson Pro, Libre Baskerville, Cormorant Garamond, Source Serif, Lora, Merriweather, Alegreya, Courier Prime and Atkinson Hyperlegible. They work in the editor, Book View and every export.
+- Font menus show each font in its own typeface, with a sample line.
+- Press **Enter** in the Timeline pop-up to save and close; **Shift+Enter** starts a new line.
+
+### Changed
+- Paper tones in Book View are more distinct, and named for what they look like: White, Cream, Sepia and Grey by day; Black, Charcoal, Brown and Slate at night.
+- Worksheets don't offer headings, quotes or scene breaks; notes don't offer scene breaks.
+- The Worksheet tag sits right beside the chapter name.
+- A page's word count sits under its title.
+- List dashes in worksheets and notes show as bullets.
+- In Book View, the pointer stays a normal arrow over the text.
+
+### Fixed
+- A name tagged from one split pane didn't appear in a worksheet open in the other pane, and typing there could save over it. Open pages now update when their text changes elsewhere.
+- Clicking Manuscript in Book View jumped to the first scene instead of the front of the book.
+
+ — 2026-12-18
 
 ### Changed
 - **Two marks instead of five.** A fact is either **Canon** (settled) or **Open** (still needs work); anything else is an unmarked note. Older Modify, Later, Discuss and Cut lines show as Open, so nothing disappears. To cut a fact, delete the line; version history keeps it.
