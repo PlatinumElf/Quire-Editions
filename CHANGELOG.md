@@ -2,6 +2,24 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.10.0 — 2026-12-18
+
+### Added
+- **Comments on passages.** Select some words and press the speech bubble in the format bar, choose Comment… from the right-click menu, or press **Ctrl Alt M**.
+  - Commented words get a soft yellow underline; click them to open the comment.
+  - The inspector has a **Comments** tab for this scene or the whole book, in reading order. Edit any comment there, use Go to to jump to its words, or Resolve to remove it (the words stay).
+  - Comments never print or export, even when ink is kept, and don't count as words. They're saved in the book's folder as comments.json.
+- **Command menu (Ctrl K).** Type what you want and press Enter. It covers every command, every scene and chapter by name, every canon entry, every theme, and every Settings page. Matching is forgiving: "xp ni" finds XP Night.
+- **Canon names don't get flagged as misspelled.** Every canon name and alias is skipped by the spellchecker, including "Mara's".
+  - Settings → Editor has a list of other words never to flag.
+  - Right-click a word for **Never flag "word"**.
+- **PDF from Book View.** The PDF button saves the pages you're looking at as a print-ready PDF (needs WeasyPrint).
+- **Print check** in Book View:
+  - Page count against the 24-page minimum and 828-page maximum.
+  - Inside margin against Amazon KDP's minimum for your page count (0.375 in up to 150 pages, rising to 0.875 in above 700), plus outside, top and bottom margins.
+  - Trim size, body text size, a missing title or author, empty scenes that would print, and scenes left out.
+  - Typography: straight quotes, double hyphens, three-dot ellipses and double spaces, each with a fix button and a **Fix all typography**. Quote curling knows ’Tis, ’em and ’90s. Every changed scene gets a snapshot first, and there's an Undo.
+
 ## 0.9.0 — 2026-12-18
 
 ### Added

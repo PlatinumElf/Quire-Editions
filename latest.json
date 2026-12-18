@@ -1,10 +1,15 @@
 {
-  "version": "0.9.0",
-  "file": "editions/Quire_0.9.0_amd64.deb",
-  "sha256": "b12d1b779e832c65592f775b778d29e45d109d4ef751bd47bf4ed394480f5187",
-  "notes": "### Added\n- **Plan view** (the new tab between Write and Book, or **Ctrl 4**). It shows the whole manuscript, or one chapter when that chapter is selected in the binder.\n  - **Outline:** every scene in a table under its chapter, with title, synopsis, POV, status, label and words. Edit any of them in place, drag the ⋮⋮ handle to reorder, or drop a scene on a chapter row to move it there. ↗ opens the scene.\n  - **Corkboard:** an index card for each scene, in its label's colour, with the synopsis on lined card and status, POV and words along the bottom. Type on a card to change its synopsis, drag cards to reorder or move them between chapters, and double-click to open one.\n  - Filter by status, label or POV. Add a scene to any chapter from there.\n- **Writing stats.** Click the word count in the top bar, or press **Ctrl Shift W**.\n  - Today against a daily goal you set, this session, your streak, and the manuscript against its target.\n  - A chart of the last 30 days with the goal marked; hover a day for its numbers, or show it as a table.\n  - Totals for the last 7 and 30 days, your usual writing day, your best day, and a finish date at your current pace.\n  - The top bar shows \"+N today\" as you write.\n  - Counts words added to manuscript scenes, saved in the book's folder as stats.json. Restoring an old version doesn't count as writing.",
+  "version": "0.10.0",
+  "file": "editions/Quire_0.10.0_amd64.deb",
+  "sha256": "505bff48406c0c16b30305453bd865472ed720f814f1aa943c0b0e6dfe5dd32d",
+  "notes": "### Added\n- **Comments on passages.** Select some words and press the speech bubble in the format bar, choose Comment… from the right-click menu, or press **Ctrl Alt M**.\n  - Commented words get a soft yellow underline; click them to open the comment.\n  - The inspector has a **Comments** tab for this scene or the whole book, in reading order. Edit any comment there, use Go to to jump to its words, or Resolve to remove it (the words stay).\n  - Comments never print or export, even when ink is kept, and don't count as words. They're saved in the book's folder as comments.json.\n- **Command menu (Ctrl K).** Type what you want and press Enter. It covers every command, every scene and chapter by name, every canon entry, every theme, and every Settings page. Matching is forgiving: \"xp ni\" finds XP Night.\n- **Canon names don't get flagged as misspelled.** Every canon name and alias is skipped by the spellchecker, including \"Mara's\".\n  - Settings → Editor has a list of other words never to flag.\n  - Right-click a word for **Never flag \"word\"**.\n- **PDF from Book View.** The PDF button saves the pages you're looking at as a print-ready PDF (needs WeasyPrint).\n- **Print check** in Book View:\n  - Page count against the 24-page minimum and 828-page maximum.\n  - Inside margin against Amazon KDP's minimum for your page count (0.375 in up to 150 pages, rising to 0.875 in above 700), plus outside, top and bottom margins.\n  - Trim size, body text size, a missing title or author, empty scenes that would print, and scenes left out.\n  - Typography: straight quotes, double hyphens, three-dot ellipses and double spaces, each with a fix button and a **Fix all typography**. Quote curling knows ’Tis, ’em and ’90s. Every changed scene gets a snapshot first, and there's an Undo.",
   "date": "2026-12-18",
   "history": [
+    {
+      "version": "0.10.0",
+      "date": "2026-12-18",
+      "notes": "### Added\n- **Comments on passages.** Select some words and press the speech bubble in the format bar, choose Comment… from the right-click menu, or press **Ctrl Alt M**.\n  - Commented words get a soft yellow underline; click them to open the comment.\n  - The inspector has a **Comments** tab for this scene or the whole book, in reading order. Edit any comment there, use Go to to jump to its words, or Resolve to remove it (the words stay).\n  - Comments never print or export, even when ink is kept, and don't count as words. They're saved in the book's folder as comments.json.\n- **Command menu (Ctrl K).** Type what you want and press Enter. It covers every command, every scene and chapter by name, every canon entry, every theme, and every Settings page. Matching is forgiving: \"xp ni\" finds XP Night.\n- **Canon names don't get flagged as misspelled.** Every canon name and alias is skipped by the spellchecker, including \"Mara's\".\n  - Settings → Editor has a list of other words never to flag.\n  - Right-click a word for **Never flag \"word\"**.\n- **PDF from Book View.** The PDF button saves the pages you're looking at as a print-ready PDF (needs WeasyPrint).\n- **Print check** in Book View:\n  - Page count against the 24-page minimum and 828-page maximum.\n  - Inside margin against Amazon KDP's minimum for your page count (0.375 in up to 150 pages, rising to 0.875 in above 700), plus outside, top and bottom margins.\n  - Trim size, body text size, a missing title or author, empty scenes that would print, and scenes left out.\n  - Typography: straight quotes, double hyphens, three-dot ellipses and double spaces, each with a fix button and a **Fix all typography**. Quote curling knows ’Tis, ’em and ’90s. Every changed scene gets a snapshot first, and there's an Undo."
+    },
     {
       "version": "0.9.0",
       "date": "2026-12-18",
@@ -99,11 +104,6 @@
       "version": "0.2.0",
       "date": "",
       "notes": "### Added\n- Renamed from Folio to **Quire**.\n- **Page Setup** for Book View: trim size presets, margins, text size, fonts, chapters on right-hand pages.\n- Export **bundles**: Standard manuscript, Modern manuscript and Book, as DOCX, native **ODT for LibreOffice**, PDF, EPUB, HTML and Markdown. Book exports embed their fonts.\n- **Version history** for every document: automatic snapshots, compare, restore, and recovery of deleted documents.\n- **Split editor**.\n- Steam Deck installer and **Update Quire** button."
-    },
-    {
-      "version": "0.1.0",
-      "date": "",
-      "notes": "### Added\n- First version (as Folio): binder, Markdown editor with autosave, Book View, and compile/export."
     }
   ]
 }
