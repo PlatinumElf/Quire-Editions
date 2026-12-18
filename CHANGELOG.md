@@ -2,7 +2,22 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.6.3 — 2026-12-18
+## 0.7.0 — 2026-12-18
+
+### Added
+- **Series and Standalone projects.** New projects start by choosing one:
+  - **Standalone book:** one book with its own canon inside its folder.
+  - **Series:** a series folder holding every book plus one shared canon. Each book has its own manuscript, notes, Book View and exports.
+- **Books in the binder.** A series shows its books at the top of the binder; click one to switch to it, or **+ Add book** to start the next one.
+- **Series details** in Settings → Series: title, subtitle, author, genre, status, planned books and premise, plus every book in reading order to rename or reorder. The canon's book names follow automatically.
+- **Make this a series.** A standalone book can become Book 1 of a new series (Settings → Series). Its folder and its canon move into a new series folder next to it; nothing else changes.
+- **ⓘ buttons** jump straight to the details: beside the book title (Book), beside the series name in the binder (Series), and beside the canon name (Canon).
+- Settings is now split into **Book**, **Series** and **Canon**.
+
+### Fixed
+- The empty-line **+** and the format bar could show on top of Settings and other pop-ups.
+
+ — 2026-12-18
 
 ### Added
 - **Family trees.** Characters have Parents, Partner, Children and Siblings fields, and the Characters page has a **Family tree** view that draws every family. You only fill in one side: a parent listed on the child counts for both. Characters who are dead, petrified or hollow show faded.
