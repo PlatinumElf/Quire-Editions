@@ -2,7 +2,21 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.4.3 — 2026-12-18
+## 0.5.0 — 2026-12-18
+
+### Added
+- **Canon fields.** Every entry has fields above its facts, set per kind of entry: Characters have Role, Status (Alive, Dead, Petrified, Hollow, Unknown), Affiliation, Standing, Ability and Appearance; Places, Factions, Powers & world rules, Creatures & threats and Timeline events each have their own.
+- Fields can be dropdowns, text, or links to other entries. Links show an **Open** button, and multi-links show as chips. Renaming an entry updates every field that links to it.
+- Fields can be ruled like facts. Hover a field to see its ruling dot; ruled fields show up in the Ledger and in the bible's open questions.
+- **First appears** is filled in automatically from where the entry is first mentioned in this book, and opens that scene.
+- **Category pages.** Click Characters, Places, Timeline or any other heading in the canon list to open a sortable table of every entry of that kind, with their fields, first appearance, canon facts and open items.
+- **Settings → Series → Canon fields** lets you rename, reorder, add or remove the fields for each kind of entry, set dropdown options, or go back to the defaults.
+
+### Changed
+- The compiled bible lists each entry's fields above its facts.
+- The open-item badge in the canon list counts open fields as well as open facts.
+
+ — 2026-12-18
 
 ### Changed
 - Canon fact lines no longer show any Markdown. Each fact is a clean line with a ruling chip in front; unruled facts get a grey **Rule** chip you can click.
