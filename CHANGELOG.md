@@ -2,6 +2,21 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.12.0 — 2026-12-18
+
+### Added
+- **Backups** (Settings → Backups):
+  - Pick a folder and Quire zips the whole book into it. In a series, the backup holds the whole series: Canon and every book. Your settings go in each backup too.
+  - Pick a folder that Dropbox keeps synced (or rclone, for Google Drive) and the backups leave the Deck on their own.
+  - Backs up once a day while Quire is open, and again when you close it if you wrote anything. **Back up now** does it on the spot.
+  - Keeps the newest 10 by default (5, 10, 20 or 30). Older ones are deleted.
+  - **Restore…** unpacks a backup into a new folder next to the original, named "(restored …)". Nothing current is overwritten.
+- **Two windows on one book**: if a book is already open in another Quire window, Quire asks before opening it again, because two windows on the same book save over each other. If the other copy is on another computer (a synced folder), it says which computer. A Quire that crashed doesn't hold the book closed.
+- **What's new**: after each update, the first launch shows what changed since the version you last used.
+
+### Changed
+- Settings (theme, editor, interface size, recent books and the rest) now live in a file, `~/.config/quire/settings.json`, instead of inside the app's web storage. They survive reinstalls and go in backups. Your current settings move over on their own.
+
 ## 0.11.1 — 2026-12-18
 
 ### Fixed
