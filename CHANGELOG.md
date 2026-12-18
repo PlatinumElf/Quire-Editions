@@ -2,7 +2,25 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.6.0 — 2026-12-18
+## 0.6.1 — 2026-12-18
+
+### Changed
+- **Two marks instead of five.** A fact is either **Canon** (settled) or **Open** (still needs work); anything else is an unmarked note. Older Modify, Later, Discuss and Cut lines show as Open, so nothing disappears. To cut a fact, delete the line; version history keeps it.
+- The mark sits in the margin to the left of each fact. Click it for a small menu (Canon, Open, No mark); unmarked lines show a faint **Mark** button when you hover them. Alt+C, Alt+O and Alt+0 still work. The row of ruling buttons is gone.
+- Fields (Role, Status…) no longer carry rulings, so the odd circle beside them is gone. The bible prints every filled field.
+- An entry's kind and Delete moved into a **⋯** menu, so events no longer show a Character / Place menu.
+- Timeline pop-up: **Save event** and **Cancel** for new events, **Done** for existing ones. Cancel throws away an event you just started.
+- Chapter folders show a **Worksheet** tag in the binder. Right-click a chapter to turn its worksheet off (or on), or do it for every chapter at once. With it off, clicking the chapter just opens or closes it.
+
+### Added
+- **Book View page colour.** A Pages button offers White, Cream, Sepia or Grey paper, each with a night version. Night pages follow the app's theme by default, or can be always on or off. Exports still print on white.
+- A **+** appears in the margin of any empty line for a scene break, heading or block quote, so nothing needs highlighting first. Ctrl+Enter also inserts a scene break.
+
+### Fixed
+- Typing in the Timeline pop-up was very slow.
+- A red spelling underline appeared under the label at the start of a new fact line.
+
+ — 2026-12-18
 
 ### Added
 - **Format bar.** Highlight text and a bar appears over it: Bold, Italic, Underline, Strikethrough, Small caps, Superscript, Heading, Block quote, Centre, No first-line indent, Scene break, Ink, Highlighter and Clear formatting. Ctrl+B, Ctrl+I and Ctrl+U work too.
