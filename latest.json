@@ -1,10 +1,15 @@
 {
-  "version": "0.8.1",
-  "file": "editions/Quire_0.8.1_amd64.deb",
-  "sha256": "560270b17796d155debb6ef68c0ad2a27f5ddb4dd7e9963b9e9474f7d63ef072",
-  "notes": "### Added\n- **Dark Retro themes:** XP Night, XP Olive Night and XP Silver Night. Each is an XP theme after dark, with the Luna title bar, classic buttons and the classic Properties window.\n- Every theme now has a day or night twin. Turning on **Match the desktop** pairs your current theme with its twin (Windows XP with XP Night, Paper with Night, Linen with Ink, and so on) instead of switching to an unrelated theme.\n\n### Changed\n- Properties → Series no longer has Subtitle or Status.\n- The World-Building label is spelled that way now, including in projects where the label list was already saved.\n\n### Fixed\n- The font menu in Settings → Editor wouldn't close: picking a font or clicking outside reopened it straight away. Esc closes it too.",
+  "version": "0.8.2",
+  "file": "editions/Quire_0.8.2_amd64.deb",
+  "sha256": "bfe3c3154a6b17a2d3c99367cfa7e65c6186fa50262db65ea25994a627b029aa",
+  "notes": "### Added\n- **Focus mode.** Press **F11**, or the new corner-brackets button in the top bar, to leave just the page. Press **Esc** or F11 to come back.\n  - The top bar, binder and inspector go away, and the window goes full screen.\n  - Every paragraph except the one you're in fades back.\n  - Typewriter scrolling keeps the line you're typing near the middle of the screen. Clicking somewhere doesn't move the page.\n  - Moving the mouse shows a small bar with the scene, its words, the words you've added this session, and a Leave focus button.\n  - Settings → Editor → Focus mode: fade all but this paragraph, all but this line, or nothing; typewriter scrolling on or off; full screen on or off.\n- **Settings → Shortcuts** lists every keyboard shortcut. **Ctrl /** opens it from anywhere.\n\n### Fixed\n- Ctrl / inside a document no longer inserts comment marks into the text.",
   "date": "2026-12-18",
   "history": [
+    {
+      "version": "0.8.2",
+      "date": "2026-12-18",
+      "notes": "### Added\n- **Focus mode.** Press **F11**, or the new corner-brackets button in the top bar, to leave just the page. Press **Esc** or F11 to come back.\n  - The top bar, binder and inspector go away, and the window goes full screen.\n  - Every paragraph except the one you're in fades back.\n  - Typewriter scrolling keeps the line you're typing near the middle of the screen. Clicking somewhere doesn't move the page.\n  - Moving the mouse shows a small bar with the scene, its words, the words you've added this session, and a Leave focus button.\n  - Settings → Editor → Focus mode: fade all but this paragraph, all but this line, or nothing; typewriter scrolling on or off; full screen on or off.\n- **Settings → Shortcuts** lists every keyboard shortcut. **Ctrl /** opens it from anywhere.\n\n### Fixed\n- Ctrl / inside a document no longer inserts comment marks into the text."
+    },
     {
       "version": "0.8.1",
       "date": "2026-12-18",

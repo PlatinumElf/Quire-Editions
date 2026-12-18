@@ -2,6 +2,20 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.8.2 — 2026-12-18
+
+### Added
+- **Focus mode.** Press **F11**, or the new corner-brackets button in the top bar, to leave just the page. Press **Esc** or F11 to come back.
+  - The top bar, binder and inspector go away, and the window goes full screen.
+  - Every paragraph except the one you're in fades back.
+  - Typewriter scrolling keeps the line you're typing near the middle of the screen. Clicking somewhere doesn't move the page.
+  - Moving the mouse shows a small bar with the scene, its words, the words you've added this session, and a Leave focus button.
+  - Settings → Editor → Focus mode: fade all but this paragraph, all but this line, or nothing; typewriter scrolling on or off; full screen on or off.
+- **Settings → Shortcuts** lists every keyboard shortcut. **Ctrl /** opens it from anywhere.
+
+### Fixed
+- Ctrl / inside a document no longer inserts comment marks into the text.
+
 ## 0.8.1 — 2026-12-18
 
 ### Added
