@@ -2,6 +2,20 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.9.0 — 2026-12-18
+
+### Added
+- **Plan view** (the new tab between Write and Book, or **Ctrl 4**). It shows the whole manuscript, or one chapter when that chapter is selected in the binder.
+  - **Outline:** every scene in a table under its chapter, with title, synopsis, POV, status, label and words. Edit any of them in place, drag the ⋮⋮ handle to reorder, or drop a scene on a chapter row to move it there. ↗ opens the scene.
+  - **Corkboard:** an index card for each scene, in its label's colour, with the synopsis on lined card and status, POV and words along the bottom. Type on a card to change its synopsis, drag cards to reorder or move them between chapters, and double-click to open one.
+  - Filter by status, label or POV. Add a scene to any chapter from there.
+- **Writing stats.** Click the word count in the top bar, or press **Ctrl Shift W**.
+  - Today against a daily goal you set, this session, your streak, and the manuscript against its target.
+  - A chart of the last 30 days with the goal marked; hover a day for its numbers, or show it as a table.
+  - Totals for the last 7 and 30 days, your usual writing day, your best day, and a finish date at your current pace.
+  - The top bar shows "+N today" as you write.
+  - Counts words added to manuscript scenes, saved in the book's folder as stats.json. Restoring an old version doesn't count as writing.
+
 ## 0.8.2 — 2026-12-18
 
 ### Added
