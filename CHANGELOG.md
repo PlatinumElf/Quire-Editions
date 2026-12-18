@@ -2,6 +2,19 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.8.1 — 2026-12-18
+
+### Added
+- **Dark Retro themes:** XP Night, XP Olive Night and XP Silver Night. Each is an XP theme after dark, with the Luna title bar, classic buttons and the classic Properties window.
+- Every theme now has a day or night twin. Turning on **Match the desktop** pairs your current theme with its twin (Windows XP with XP Night, Paper with Night, Linen with Ink, and so on) instead of switching to an unrelated theme.
+
+### Changed
+- Properties → Series no longer has Subtitle or Status.
+- The World-Building label is spelled that way now, including in projects where the label list was already saved.
+
+### Fixed
+- The font menu in Settings → Editor wouldn't close: picking a font or clicking outside reopened it straight away. Esc closes it too.
+
 ## 0.8.0 — 2026-12-18
 
 ### Added
