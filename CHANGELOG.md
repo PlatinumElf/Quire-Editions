@@ -2,6 +2,12 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.11.1 — 2026-12-18
+
+### Fixed
+- Updates no longer leave installer files in your Downloads folder. The installer downloads to a temporary folder and is deleted once the update installs. Only if installing fails is it kept in Downloads, so you can install it by hand.
+- Installers that earlier versions left in Downloads (Quire_<version>_amd64.deb) are cleared when Quire starts. Nothing else in Downloads is touched.
+
 ## 0.11.0 — 2026-12-18
 
 ### Added
