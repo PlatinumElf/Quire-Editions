@@ -2,7 +2,20 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.5.0 — 2026-12-18
+## 0.6.0 — 2026-12-18
+
+### Added
+- **Format bar.** Highlight text and a bar appears over it: Bold, Italic, Underline, Strikethrough, Small caps, Superscript, Heading, Block quote, Centre, No first-line indent, Scene break, Ink, Highlighter and Clear formatting. Ctrl+B, Ctrl+I and Ctrl+U work too.
+- **Ink.** Five named ink colours for marking your own drafts: Rewrite, Check canon, Keep, Research and Idea. Rename them in Settings → Project → Ink meanings. Ink and highlighter only show while you write; Book View and exports leave them out, unless you tick **Keep ink and highlighter** when compiling.
+- The Inspector lists the ink marks in the book. Click one to jump to the next passage in that ink.
+- Right-clicking a highlight shows the same formatting, plus the worksheet and canon actions when the highlight is a name.
+- Scene breaks show as a centred `* * *` in the editor, and block quotes are indented.
+
+### Changed
+- Underline, small caps, superscript, strikethrough, centred and no-indent paragraphs carry into Book View and every export (DOCX, ODT, PDF, EPUB, HTML).
+- The formatting code never shows in the editor, and it isn't counted as words.
+
+ — 2026-12-18
 
 ### Added
 - **Canon fields.** Every entry has fields above its facts, set per kind of entry: Characters have Role, Status (Alive, Dead, Petrified, Hollow, Unknown), Affiliation, Standing, Ability and Appearance; Places, Factions, Powers & world rules, Creatures & threats and Timeline events each have their own.
