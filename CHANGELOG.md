@@ -2,7 +2,19 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.6.2 — 2026-12-18
+## 0.6.3 — 2026-12-18
+
+### Added
+- **Family trees.** Characters have Parents, Partner, Children and Siblings fields, and the Characters page has a **Family tree** view that draws every family. You only fill in one side: a parent listed on the child counts for both. Characters who are dead, petrified or hollow show faded.
+- **Place and faction trees.** Set **Part of** on a place (a district in a city, a bar in a hotel) or a faction, and the Places and Factions pages get a **Tree** view showing what sits inside what.
+- The worksheet suggests canon entries **mentioned in this chapter** that aren't on it yet; add them one at a time or all at once.
+
+### Changed
+- **The chapter worksheet is now a table** of everything tagged in that chapter, grouped by kind, with each entry's key details. It starts blank; a kind only appears once something's tagged under it. **Notes** sit below a dividing line. Click a name to open it in the canon, or take it off the worksheet with ×.
+- Clicking a chapter's name opens or closes it. The **Worksheet** tag is the button that opens its worksheet.
+- Existing worksheets carry over: tagged names become rows, and anything else written in them moves into the notes.
+
+ — 2026-12-18
 
 ### Added
 - **Tag as** in the highlight bar: highlight a name in a scene and add it to the canon and the chapter's worksheet without right-clicking.
