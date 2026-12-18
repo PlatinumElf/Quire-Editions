@@ -2,6 +2,26 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.13.0 — 2026-12-18
+
+### Added
+- **Whole chapter as one text** (Ctrl Shift O, the **Whole chapter** button under a scene's title, or Ctrl K):
+  - Read and edit a chapter's scenes as one continuous text. Each scene still saves to its own file.
+  - Scenes are separated by a divider showing the scene's title and word count. Dividers can't be typed into or deleted, so scenes never run into each other.
+  - Click a scene's title in a divider to open that scene on its own.
+  - The binder and Inspector follow the scene your cursor is in.
+  - Click a chapter in the binder while this is on and you get its text instead of its worksheet.
+- **Split a scene** at the cursor (Ctrl Shift K, the margin **+** menu, or Ctrl K). The rest becomes a new scene right after it, with the same POV, status and label. Highlight words first and right-click to use them as the new scene's title.
+- **Merge scenes**: right-click a scene → **Merge with** the next one, or select several and merge them. The merged scenes go to the Trash, so nothing is lost. A version of the first scene is saved before each split or merge.
+- **Duplicate** a scene or a whole chapter (right-click → Duplicate, or Ctrl K). Comments stay with the original.
+- **Select several binder items**: Ctrl click to add or remove one, Shift click (or Shift ↑ ↓) for a run. Then:
+  - Drag them all at once, in order, or Delete to trash them all.
+  - Right-click to merge them, include or exclude them from compile, or set their status or label.
+  - Esc clears the selection.
+
+### Changed
+- Typing no longer slows down as the book grows. In a 100,000-word book, Quire's own work per keystroke dropped from about 6.6 ms to under 0.5 ms. Ink-mark counts and other whole-book panels now update a moment after you stop typing.
+
 ## 0.12.0 — 2026-12-18
 
 ### Added
