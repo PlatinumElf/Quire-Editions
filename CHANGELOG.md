@@ -2,7 +2,12 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
-## 0.15.0 — 2026-12-18 16.17
+## 0.15.1 — 2026-12-18 5:32 PM
+### Changed
+- Release times use a 12-hour clock with a colon (4:17 PM) everywhere: the changelog, the What's new card and Settings → Updates.
+- **Plan · Write · Book** sit in the exact center of the top bar, with **Canon** just to their left.
+
+## 0.15.0 — 2026-12-18 4:17 PM
 ### Added
 - **Faction hierarchy** (Canon → Factions opens on it, and every faction's own page shows its own):
   - A chart of who's in charge of whom, drawn like the family tree. The faction's Leader is at the top, and everyone hangs under the person they answer to.
@@ -12,7 +17,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
   - **Right-click a person** to make them leader, move them straight under the leader, or take them out of the faction. Anyone who answered to them moves up a level.
   - **+ Add member**: pick an existing character, or type a new name to create one already in the faction.
 - **Answers to**, a new character field: the person this character answers to. It's what the hierarchy is drawn from. It's also added to canons whose character fields were customised, and if you delete it there, it stays deleted.
-- Release times: the changelog, the What's new card and Settings → Updates now show when each version came out, as HH.MM (Eastern).
+- Release times: the changelog, the What's new card and Settings → Updates now show when each version came out (Eastern time).
 
 ### Changed
 - **Plan** comes first in the view switcher: Plan · Write · Book. Ctrl 1–4 follow the buttons left to right: Ctrl 1 Plan, Ctrl 2 Write, Ctrl 3 Book, Ctrl 4 Canon.
@@ -20,7 +25,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - Triple-clicking text on a corkboard card no longer opens the scene in Write. Only the ↗ button does.
 
-## 0.14.0 — 2026-12-18 14.50
+## 0.14.0 — 2026-12-18 2:50 PM
 
 ### Added
 - **Front and back matter in EPUB and Word books.** The copyright page, dedication, epigraph, acknowledgments, About the Author and Also by now go into the EPUB and the Word book layout too, not only Book View and the PDF.
@@ -41,7 +46,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - Checked "title on its own page" chapter openers in the PDF: each opener lands on a right-hand page, a blank page is added where needed, and the PDF's page count matches Book View.
 
-## 0.13.0 — 2026-12-18 14.42
+## 0.13.0 — 2026-12-18 2:42 PM
 
 ### Added
 - **Whole chapter as one text** (Ctrl Shift O, the **Whole chapter** button under a scene's title, or Ctrl K):
@@ -61,7 +66,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Changed
 - Typing no longer slows down as the book grows. In a 100,000-word book, Quire's own work per keystroke dropped from about 6.6 ms to under 0.5 ms. Ink-mark counts and other whole-book panels now update a moment after you stop typing.
 
-## 0.12.0 — 2026-12-18 14.29
+## 0.12.0 — 2026-12-18 2:29 PM
 
 ### Added
 - **Backups** (Settings → Backups):
@@ -76,13 +81,13 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Changed
 - Settings (theme, editor, interface size, recent books and the rest) now live in a file, `~/.config/quire/settings.json`, instead of inside the app's web storage. They survive reinstalls and go in backups. Your current settings move over on their own.
 
-## 0.11.1 — 2026-12-18 12.59
+## 0.11.1 — 2026-12-18 12:59 PM
 
 ### Fixed
 - Updates no longer leave installer files in your Downloads folder. The installer downloads to a temporary folder and is deleted once the update installs. Only if installing fails is it kept in Downloads, so you can install it by hand.
 - Installers that earlier versions left in Downloads (Quire_<version>_amd64.deb) are cleared when Quire starts. Nothing else in Downloads is touched.
 
-## 0.11.0 — 2026-12-18 12.53
+## 0.11.0 — 2026-12-18 12:53 PM
 
 ### Added
 - **Front and back matter** (Book View → Page Setup → Front and back matter…, or Ctrl K → "front"):
@@ -105,7 +110,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Changed
 - PDFs from Book View and Compile include the front and back matter and match Book View page for page.
 
-## 0.10.0 — 2026-12-18 12.41
+## 0.10.0 — 2026-12-18 12:41 PM
 
 ### Added
 - **Comments on passages.** Select some words and press the speech bubble in the format bar, choose Comment… from the right-click menu, or press **Ctrl Alt M**.
@@ -123,7 +128,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
   - Trim size, body text size, a missing title or author, empty scenes that would print, and scenes left out.
   - Typography: straight quotes, double hyphens, three-dot ellipses and double spaces, each with a fix button and a **Fix all typography**. Quote curling knows ’Tis, ’em and ’90s. Every changed scene gets a snapshot first, and there's an Undo.
 
-## 0.9.0 — 2026-12-18 10.21
+## 0.9.0 — 2026-12-18 10:21 AM
 
 ### Added
 - **Plan view** (the new tab between Write and Book, or **Ctrl 4**). It shows the whole manuscript, or one chapter when that chapter is selected in the binder.
@@ -137,7 +142,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
   - The top bar shows "+N today" as you write.
   - Counts words added to manuscript scenes, saved in the book's folder as stats.json. Restoring an old version doesn't count as writing.
 
-## 0.8.2 — 2026-12-18 10.08
+## 0.8.2 — 2026-12-18 10:08 AM
 
 ### Added
 - **Focus mode.** Press **F11**, or the new corner-brackets button in the top bar, to leave just the page. Press **Esc** or F11 to come back.
@@ -151,7 +156,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - Ctrl / inside a document no longer inserts comment marks into the text.
 
-## 0.8.1 — 2026-12-18 09.58
+## 0.8.1 — 2026-12-18 9:58 AM
 
 ### Added
 - **Dark Retro themes:** XP Night, XP Olive Night and XP Silver Night. Each is an XP theme after dark, with the Luna title bar, classic buttons and the classic Properties window.
@@ -164,7 +169,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - The font menu in Settings → Editor wouldn't close: picking a font or clicking outside reopened it straight away. Esc closes it too.
 
-## 0.8.0 — 2026-12-18 09.42
+## 0.8.0 — 2026-12-18 9:42 AM
 
 ### Added
 - **Themes.** Settings → Appearance has thirteen, each with a preview:
@@ -194,7 +199,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - Version headings in this changelog that had lost their numbers (0.4.3 to 0.6.3), which made the update notes run several versions together.
 
-## 0.7.2 — 2026-12-18 09.25
+## 0.7.2 — 2026-12-18 9:25 AM
 
 ### Added
 - **Find and replace across the project** (Ctrl+Shift+F, or the magnifier in the top bar; Ctrl+Shift+H opens it with Replace showing). The panel takes the binder's place.
@@ -209,7 +214,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - The 0.7.0 heading in this changelog.
 
-## 0.7.1 — 2026-12-18 09.11
+## 0.7.1 — 2026-12-18 9:11 AM
 
 ### Added
 - **Properties window.** The ⓘ beside the book title opens a Windows XP–style Properties window with **General** (type, location, word count, chapters, scenes, canon entries, created and modified), **Series** (in a series) and **Book** tabs. Changes wait for **OK** or **Apply**; **Cancel** throws them away. Drag it by its title bar.
@@ -221,7 +226,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - One clean ⓘ icon beside the title; the extra ones in the binder and the Canon view are gone.
 - Tagging a name now says when it couldn't go on a worksheet, and why (the scene isn't in a chapter, it's a Notes page, or the chapter's worksheet is off).
 
-## 0.7.0 — 2026-12-18 08.27
+## 0.7.0 — 2026-12-18 8:27 AM
 
 ### Added
 - **Series and Standalone projects.** New projects start by choosing one:
@@ -236,7 +241,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - The empty-line **+** and the format bar could show on top of Settings and other pop-ups.
 
-## 0.6.3 — 2026-12-18 08.02
+## 0.6.3 — 2026-12-18 8:02 AM
 
 ### Added
 - **Family trees.** Characters have Parents, Partner, Children and Siblings fields, and the Characters page has a **Family tree** view that draws every family. You only fill in one side: a parent listed on the child counts for both. Characters who are dead, petrified or hollow show faded.
@@ -248,7 +253,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - Clicking a chapter's name opens or closes it. The **Worksheet** tag is the button that opens its worksheet.
 - Existing worksheets carry over: tagged names become rows, and anything else written in them moves into the notes.
 
-## 0.6.2 — 2026-12-18 07.46
+## 0.6.2 — 2026-12-18 7:46 AM
 
 ### Added
 - **Tag as** in the highlight bar: highlight a name in a scene and add it to the canon and the chapter's worksheet without right-clicking.
@@ -268,7 +273,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - A name tagged from one split pane didn't appear in a worksheet open in the other pane, and typing there could save over it. Open pages now update when their text changes elsewhere.
 - Clicking Manuscript in Book View jumped to the first scene instead of the front of the book.
 
-## 0.6.1 — 2026-12-18 06.16
+## 0.6.1 — 2026-12-18 6:16 AM
 
 ### Changed
 - **Two marks instead of five.** A fact is either **Canon** (settled) or **Open** (still needs work); anything else is an unmarked note. Older Modify, Later, Discuss and Cut lines show as Open, so nothing disappears. To cut a fact, delete the line; version history keeps it.
@@ -286,7 +291,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - Typing in the Timeline pop-up was very slow.
 - A red spelling underline appeared under the label at the start of a new fact line.
 
-## 0.6.0 — 2026-12-18 05.47
+## 0.6.0 — 2026-12-18 5:47 AM
 
 ### Added
 - **Format bar.** Highlight text and a bar appears over it: Bold, Italic, Underline, Strikethrough, Small caps, Superscript, Heading, Block quote, Centre, No first-line indent, Scene break, Ink, Highlighter and Clear formatting. Ctrl+B, Ctrl+I and Ctrl+U work too.
@@ -299,7 +304,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - Underline, small caps, superscript, strikethrough, centred and no-indent paragraphs carry into Book View and every export (DOCX, ODT, PDF, EPUB, HTML).
 - The formatting code never shows in the editor, and it isn't counted as words.
 
-## 0.5.0 — 2026-12-18 05.33
+## 0.5.0 — 2026-12-18 5:33 AM
 
 ### Added
 - **Canon fields.** Every entry has fields above its facts, set per kind of entry: Characters have Role, Status (Alive, Dead, Petrified, Hollow, Unknown), Affiliation, Standing, Ability and Appearance; Places, Factions, Powers & world rules, Creatures & threats and Timeline events each have their own.
@@ -313,7 +318,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - The compiled bible lists each entry's fields above its facts.
 - The open-item badge in the canon list counts open fields as well as open facts.
 
-## 0.4.3 — 2026-12-18 05.24
+## 0.4.3 — 2026-12-18 5:24 AM
 
 ### Changed
 - Canon fact lines no longer show any Markdown. Each fact is a clean line with a ruling chip in front; unruled facts get a grey **Rule** chip you can click.
@@ -323,7 +328,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - The fact counts at the top of an entry now read "Facts: 3 canon · 1 to discuss" so they don't look like entry counts.
 - Chapter worksheets put **Notes** at the bottom. Existing worksheets are moved over automatically the next time you open the project, and new worksheet sections are added above Notes.
 
-## 0.4.2 — 2026-12-18 04.33
+## 0.4.2 — 2026-12-18 4:33 AM
 
 ### Added
 - **Interface size** in Settings → Appearance. Auto fits your screen (125% on a 2560-wide monitor). Ctrl + and Ctrl − change it anywhere; Ctrl 0 goes back to Auto.
@@ -335,7 +340,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - Alt+L selected the whole line instead of marking it Later.
 
-## 0.4.1 — 2026-12-18 04.20
+## 0.4.1 — 2026-12-18 4:20 AM
 
 ### Added
 - Quire updates itself. When a new version is published, an **Update** button appears in the top bar; it downloads, verifies and installs the update, then restarts Quire. Settings → Updates shows the current version and release notes.
