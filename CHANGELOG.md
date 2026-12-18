@@ -1,0 +1,87 @@
+# Quire changelog
+
+Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
+
+## 0.4.3 — 2026-12-18
+
+### Changed
+- Canon fact lines no longer show any Markdown. Each fact is a clean line with a ruling chip in front; unruled facts get a grey **Rule** chip you can click.
+- The empty fact list shows a plain hint instead of example code.
+- Writing hides Markdown everywhere: `##` heading marks are gone, and `*italic*`, `**bold**` and `[[link]]` brackets only show while your cursor is inside them.
+- Timeline is view-only. Clicking an event (or adding one) opens a large pop-up editor; Esc or clicking outside closes it.
+- The fact counts at the top of an entry now read "Facts: 3 canon · 1 to discuss" so they don't look like entry counts.
+- Chapter worksheets put **Notes** at the bottom. Existing worksheets are moved over automatically the next time you open the project, and new worksheet sections are added above Notes.
+
+## 0.4.2 — 2026-12-18
+
+### Added
+- **Interface size** in Settings → Appearance. Auto fits your screen (125% on a 2560-wide monitor). Ctrl + and Ctrl − change it anywhere; Ctrl 0 goes back to Auto.
+- Canon entries have **Canon · Modify · Later · Discuss · Cut · Clear** buttons to rule the current line.
+
+### Changed
+- Canon entry pages use the full width with larger text, fields and menus.
+
+### Fixed
+- Alt+L selected the whole line instead of marking it Later.
+
+## 0.4.1 — 2026-12-18
+
+### Added
+- Quire updates itself. When a new version is published, an **Update** button appears in the top bar; it downloads, verifies and installs the update, then restarts Quire. Settings → Updates shows the current version and release notes.
+
+## 0.4.0
+
+### Added
+- **Settings** window (Ctrl ,) with Project, Series, Editor and Appearance tabs, plus more project details: subtitle, genre, logline, status, word target, deadline and series book.
+- **Chapter worksheets**: every chapter folder opens its own page. Highlight text in a scene and right-click to send it to the chapter worksheet and create a canon entry in one step.
+- Timeline has three views: **Chronicle**, **Track** and **Board** (drag to reorder or move events between books).
+- Right-click an item in Trash to delete it permanently.
+
+### Changed
+- The inspector follows whichever split pane you're working in.
+- Write | Book is a segmented switch; Canon is its own button.
+- An event's book is chosen from a dropdown, with "+ New book".
+- The clock button opens version history instead of taking a snapshot.
+- Adding a Timeline event no longer jumps you to Entries.
+
+### Fixed
+- Events ruled Discuss with no text yet were missing from the Ledger.
+- Purple highlight on the canon list icons.
+
+## 0.3.1
+
+### Added
+- Spellcheck with suggestions.
+- Light / dark / system theme.
+
+### Fixed
+- Blank white window on first launch.
+- Duplicate spelling suggestions.
+- Browser Back/Reload menu appearing on right-click.
+- Steam Deck menu entry read "Quire (on quire)".
+- New projects failed to default to Documents in a bare home folder.
+
+## 0.3.0
+
+### Added
+- **Series canon**: a shared worldbuilding wiki for the whole series, with characters, places, factions, powers & world rules, creatures & threats, and timeline events.
+- Rulings on every fact line: Canon, Modify, Later, Discuss, Cut.
+- **Ledger** of every ruled fact, and a **Timeline** of events by book.
+- `[[links]]` from scenes to canon entries, with autocomplete and Ctrl-click to open; "Mentioned in" lists where an entry appears.
+- **Compile bible**: the whole canon as a PDF or document.
+- Version history for canon entries.
+
+## 0.2.0
+
+### Added
+- Renamed from Folio to **Quire**.
+- **Page Setup** for Book View: trim size presets, margins, text size, fonts, chapters on right-hand pages.
+- Export **bundles**: Standard manuscript, Modern manuscript and Book, as DOCX, native **ODT for LibreOffice**, PDF, EPUB, HTML and Markdown. Book exports embed their fonts.
+- **Version history** for every document: automatic snapshots, compare, restore, and recovery of deleted documents.
+- **Split editor**.
+- Steam Deck installer and **Update Quire** button.
+
+## 0.1.0
+
+### Added
+- First version (as Folio): binder, Markdown editor with autosave, Book View, and compile/export.

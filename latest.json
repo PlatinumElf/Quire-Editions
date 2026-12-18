@@ -1,7 +1,7 @@
 {
-  "version": "0.4.2",
-  "file": "editions/Quire_0.4.2_amd64.deb",
-  "sha256": "9452dfca7724cc5dcb056c185b9a49f696342b487e5bbf28f9d9d21c9cbc77db",
-  "notes": "Bigger, roomier interface. Settings \u2192 Appearance has a new Interface size (Auto fits your screen; Ctrl + / Ctrl \u2212 / Ctrl 0 change it anywhere). Canon entries use the full width with larger text, and have Canon / Modify / Later / Discuss / Cut buttons to rule a line. Fixed: Alt+L selected the line instead of marking it Later.",
+  "version": "0.4.3",
+  "file": "editions/Quire_0.4.3_amd64.deb",
+  "sha256": "1e8d85783b44f3629c2dd771322cc1d64cb54a992fa1fd4f33fbfd3b15f49450",
+  "notes": "### Changed\n- Canon fact lines no longer show any Markdown. Each fact is a clean line with a ruling chip in front; unruled facts get a grey **Rule** chip you can click.\n- The empty fact list shows a plain hint instead of example code.\n- Writing hides Markdown everywhere: `##` heading marks are gone, and `*italic*`, `**bold**` and `[[link]]` brackets only show while your cursor is inside them.\n- Timeline is view-only. Clicking an event (or adding one) opens a large pop-up editor; Esc or clicking outside closes it.\n- The fact counts at the top of an entry now read \"Facts: 3 canon \u00b7 1 to discuss\" so they don't look like entry counts.\n- Chapter worksheets put **Notes** at the bottom. Existing worksheets are moved over automatically the next time you open the project, and new worksheet sections are added above Notes.",
   "date": "2026-12-18"
 }
