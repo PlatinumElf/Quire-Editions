@@ -2,6 +2,21 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.7.2 — 2026-12-18
+
+### Added
+- **Find and replace across the project** (Ctrl+Shift+F, or the magnifier in the top bar; Ctrl+Shift+H opens it with Replace showing). The panel takes the binder's place.
+  - Searches the text as it reads: a phrase still matches across italics, ink, small caps and links, and curly and straight quotes match each other.
+  - Choose where to look: Manuscript, Notes, Worksheets, Canon. Match case, whole words, and patterns (regular expressions, with $1 in replacements).
+  - Results grouped by document with a line of context. Click one, or press Enter / Shift+Enter, to jump to it and select it.
+  - Replace one, Replace here (one document), or Replace all after a confirmation. A replacement keeps the formatting around it, and keeps capitals (mara → maren, Mara → Maren, MARA → MAREN) unless Match case is on.
+  - Every document changed gets a snapshot first, and the last replacement has an **Undo**.
+  - Replacing a canon entry's exact name offers to rename the entry too, so links keep pointing at it.
+- Binder: a faint guide line shows which chapter each scene sits in, and an empty chapter says so.
+
+### Fixed
+- The 0.7.0 heading in this changelog.
+
 ## 0.7.1 — 2026-12-18
 
 ### Added
@@ -14,7 +29,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - One clean ⓘ icon beside the title; the extra ones in the binder and the Canon view are gone.
 - Tagging a name now says when it couldn't go on a worksheet, and why (the scene isn't in a chapter, it's a Notes page, or the chapter's worksheet is off).
 
- — 2026-12-18
+## 0.7.0 — 2026-12-18
 
 ### Added
 - **Series and Standalone projects.** New projects start by choosing one:
