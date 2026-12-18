@@ -2,6 +2,36 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.8.0 — 2026-12-18
+
+### Added
+- **Themes.** Settings → Appearance has thirteen, each with a preview:
+  - Light: **Paper**, **Linen**, **Sage**, **Daylight**.
+  - Dark: **Night**, **Ink**, **Forest**, **Ember**, **Plum**, **High contrast**.
+  - Retro: **Windows XP**, **XP Olive Green**, **XP Silver**. The top bar becomes a Luna title bar, buttons and fields go classic, and the Properties window is the full XP one.
+  - **Match the desktop** switches between a day theme and a night theme you choose.
+  - The project menu has a quick theme switcher.
+- **Scene POV, status and labels.** Set them in the inspector for any scene or chapter.
+  - POV lists your canon characters, with "Someone else…" for anyone else.
+  - Statuses: To do, In progress, First draft, Revised, Final, Done.
+  - Labels have colours, and a scene's icon in the binder takes its label's colour. Hover a scene to see its label, status and POV.
+  - Rename, reorder, recolour, add or remove statuses and labels in Settings → Project.
+- **Properties → General is now a read-only summary:**
+  - Writing: words, target, deadline and words a day, reading time, print length.
+  - Structure: chapters, scenes, left-out and empty scenes, average, longest and shortest scene, worksheets, notes.
+  - Canon: entries by kind; canon, open and unmarked facts.
+  - Ink marks by colour.
+  - History: created, modified, snapshots.
+  - Editing stays on the Series and Book tabs.
+- The update window shows every version since yours, each under its own heading, with nested points kept nested.
+
+### Changed
+- The Properties window follows the theme. The blue XP look only appears with an XP theme.
+- Every dropdown is drawn by Quire, so it matches the theme instead of turning dark under a dark desktop theme. They work from the keyboard too: arrows, Enter, Esc, and typing to jump.
+
+### Fixed
+- Version headings in this changelog that had lost their numbers (0.4.3 to 0.6.3), which made the update notes run several versions together.
+
 ## 0.7.2 — 2026-12-18
 
 ### Added
@@ -44,7 +74,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 ### Fixed
 - The empty-line **+** and the format bar could show on top of Settings and other pop-ups.
 
- — 2026-12-18
+## 0.6.3 — 2026-12-18
 
 ### Added
 - **Family trees.** Characters have Parents, Partner, Children and Siblings fields, and the Characters page has a **Family tree** view that draws every family. You only fill in one side: a parent listed on the child counts for both. Characters who are dead, petrified or hollow show faded.
@@ -56,7 +86,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - Clicking a chapter's name opens or closes it. The **Worksheet** tag is the button that opens its worksheet.
 - Existing worksheets carry over: tagged names become rows, and anything else written in them moves into the notes.
 
- — 2026-12-18
+## 0.6.2 — 2026-12-18
 
 ### Added
 - **Tag as** in the highlight bar: highlight a name in a scene and add it to the canon and the chapter's worksheet without right-clicking.
@@ -76,7 +106,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - A name tagged from one split pane didn't appear in a worksheet open in the other pane, and typing there could save over it. Open pages now update when their text changes elsewhere.
 - Clicking Manuscript in Book View jumped to the first scene instead of the front of the book.
 
- — 2026-12-18
+## 0.6.1 — 2026-12-18
 
 ### Changed
 - **Two marks instead of five.** A fact is either **Canon** (settled) or **Open** (still needs work); anything else is an unmarked note. Older Modify, Later, Discuss and Cut lines show as Open, so nothing disappears. To cut a fact, delete the line; version history keeps it.
@@ -94,7 +124,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - Typing in the Timeline pop-up was very slow.
 - A red spelling underline appeared under the label at the start of a new fact line.
 
- — 2026-12-18
+## 0.6.0 — 2026-12-18
 
 ### Added
 - **Format bar.** Highlight text and a bar appears over it: Bold, Italic, Underline, Strikethrough, Small caps, Superscript, Heading, Block quote, Centre, No first-line indent, Scene break, Ink, Highlighter and Clear formatting. Ctrl+B, Ctrl+I and Ctrl+U work too.
@@ -107,7 +137,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - Underline, small caps, superscript, strikethrough, centred and no-indent paragraphs carry into Book View and every export (DOCX, ODT, PDF, EPUB, HTML).
 - The formatting code never shows in the editor, and it isn't counted as words.
 
- — 2026-12-18
+## 0.5.0 — 2026-12-18
 
 ### Added
 - **Canon fields.** Every entry has fields above its facts, set per kind of entry: Characters have Role, Status (Alive, Dead, Petrified, Hollow, Unknown), Affiliation, Standing, Ability and Appearance; Places, Factions, Powers & world rules, Creatures & threats and Timeline events each have their own.
@@ -121,7 +151,7 @@ Every released version, newest first. Changes are grouped as **Added**, **Change
 - The compiled bible lists each entry's fields above its facts.
 - The open-item badge in the canon list counts open fields as well as open facts.
 
- — 2026-12-18
+## 0.4.3 — 2026-12-18
 
 ### Changed
 - Canon fact lines no longer show any Markdown. Each fact is a clean line with a ruling chip in front; unruled facts get a grey **Rule** chip you can click.
