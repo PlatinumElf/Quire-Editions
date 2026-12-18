@@ -1,0 +1,7 @@
+{
+  "version": "0.4.1",
+  "file": "editions/Quire_0.4.1_amd64.deb",
+  "sha256": "7a3ce3da0fa356a9e99666610fcfe4531c5c3b703b71fac4934bc1511eb7e795",
+  "notes": "Quire now updates itself. When a new version is published, an Update button appears in the top bar: one click downloads it, checks it and installs it, then you restart Quire.",
+  "date": "2026-12-18"
+}
