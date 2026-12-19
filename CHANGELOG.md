@@ -2,6 +2,17 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.19.0 — 2026-12-19 10:35 AM
+### Added
+- **Quire has an app icon**: a leather-bound book, in oxblood by default. It's in the launcher, the taskbar, the window and the start screen.
+- **Six colorways** (Settings → Appearance → **App icon**): oxblood, forest, navy, black, saddle tan and plum. Picking one:
+  - changes the window's icon straight away, and every time Quire starts after;
+  - copies that colorway into your home icon folder, which Distrobox shares with SteamOS;
+  - points Quire's launcher entries in your home folder (such as the one `distrobox-export` makes) at it.
+
+  Quire only changes launcher entries that already exist; it never makes new ones.
+- The installer includes all six colorways at every standard size, so any launcher can use them by name (`quire-forest` and so on).
+
 ## 0.18.0 — 2026-12-19 9:07 AM
 ### Added
 - **The icon library doubled, from 58 to 117 icons.** New ones in every group:
