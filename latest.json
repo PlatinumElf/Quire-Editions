@@ -1,10 +1,16 @@
 {
-  "version": "0.15.1",
-  "file": "editions/Quire_0.15.1_amd64.deb",
-  "sha256": "b510ed57cefefcfd84cc33df7c4c4f6ce83d0e933f6816ed2ea91e9be12159ad",
-  "notes": "### Changed\n- Release times use a 12-hour clock with a colon (4:17 PM) everywhere: the changelog, the What's new card and Settings → Updates.\n- **Plan · Write · Book** sit in the exact center of the top bar, with **Canon** just to their left.",
-  "date": "2026-12-18",
+  "version": "0.16.0",
+  "file": "editions/Quire_0.16.0_amd64.deb",
+  "sha256": "747b9924ab7829e2a04bfa6a205ca73ae375e1345a9f1dbd178bd65abeedddd9",
+  "notes": "### Added\n- **Change icon**: right-click anything in the binder → **Change icon…**, click the icon above a title in Write, click a scene's icon in Plan, or Ctrl K → Change icon.\n  - **58 icons in two styles**, **Line** (thin outlines, like the rest of Quire) and **Filled** (solid and colourful), in seven groups: files & folders, books & volumes, flags, pins & markers, status, people, places & buildings, and weapons & armour.\n  - **Any colour**: your label colours, twelve swatches, or any colour at all with the **+**. Filled icons put your colour on the main part and keep the rest true to life: a red flag on a wooden pole, a sword's guard in your colour with a steel blade.\n  - **Emoji**: every standard emoji, searchable by name or keyword (fire, skull, crown…).\n  - **Letters**: up to three letters or numbers on a coloured tile, like **B2** or **IX**.\n  - **Search** across icon names and related words, and your **recent** icons at the top.\n  - Select several binder items (Ctrl or Shift click), then **Change icon…** sets them all at once.\n  - **Automatic icon** goes back to Quire's own.\n- Icons show in the binder, Plan's outline and corkboard, and above the title in Write.\n- **Label colours tint icons**: a scene's icon takes its label's colour unless you've given the icon a colour of its own. Switch it off in Settings → Appearance → Icons.\n\n### Changed\n- Scenes with no words yet have a faint, dashed page icon, so the gaps in a draft stand out.",
+  "date": "2026-12-19",
   "history": [
+    {
+      "version": "0.16.0",
+      "date": "2026-12-18",
+      "time": "10:29 PM",
+      "notes": "### Added\n- **Change icon**: right-click anything in the binder → **Change icon…**, click the icon above a title in Write, click a scene's icon in Plan, or Ctrl K → Change icon.\n  - **58 icons in two styles**, **Line** (thin outlines, like the rest of Quire) and **Filled** (solid and colourful), in seven groups: files & folders, books & volumes, flags, pins & markers, status, people, places & buildings, and weapons & armour.\n  - **Any colour**: your label colours, twelve swatches, or any colour at all with the **+**. Filled icons put your colour on the main part and keep the rest true to life: a red flag on a wooden pole, a sword's guard in your colour with a steel blade.\n  - **Emoji**: every standard emoji, searchable by name or keyword (fire, skull, crown…).\n  - **Letters**: up to three letters or numbers on a coloured tile, like **B2** or **IX**.\n  - **Search** across icon names and related words, and your **recent** icons at the top.\n  - Select several binder items (Ctrl or Shift click), then **Change icon…** sets them all at once.\n  - **Automatic icon** goes back to Quire's own.\n- Icons show in the binder, Plan's outline and corkboard, and above the title in Write.\n- **Label colours tint icons**: a scene's icon takes its label's colour unless you've given the icon a colour of its own. Switch it off in Settings → Appearance → Icons.\n\n### Changed\n- Scenes with no words yet have a faint, dashed page icon, so the gaps in a draft stand out."
+    },
     {
       "version": "0.15.1",
       "date": "2026-12-18",
@@ -118,12 +124,6 @@
       "date": "2026-12-18",
       "time": "5:47 AM",
       "notes": "### Added\n- **Format bar.** Highlight text and a bar appears over it: Bold, Italic, Underline, Strikethrough, Small caps, Superscript, Heading, Block quote, Centre, No first-line indent, Scene break, Ink, Highlighter and Clear formatting. Ctrl+B, Ctrl+I and Ctrl+U work too.\n- **Ink.** Five named ink colours for marking your own drafts: Rewrite, Check canon, Keep, Research and Idea. Rename them in Settings → Project → Ink meanings. Ink and highlighter only show while you write; Book View and exports leave them out, unless you tick **Keep ink and highlighter** when compiling.\n- The Inspector lists the ink marks in the book. Click one to jump to the next passage in that ink.\n- Right-clicking a highlight shows the same formatting, plus the worksheet and canon actions when the highlight is a name.\n- Scene breaks show as a centred `* * *` in the editor, and block quotes are indented.\n\n### Changed\n- Underline, small caps, superscript, strikethrough, centred and no-indent paragraphs carry into Book View and every export (DOCX, ODT, PDF, EPUB, HTML).\n- The formatting code never shows in the editor, and it isn't counted as words."
-    },
-    {
-      "version": "0.5.0",
-      "date": "2026-12-18",
-      "time": "5:33 AM",
-      "notes": "### Added\n- **Canon fields.** Every entry has fields above its facts, set per kind of entry: Characters have Role, Status (Alive, Dead, Petrified, Hollow, Unknown), Affiliation, Standing, Ability and Appearance; Places, Factions, Powers & world rules, Creatures & threats and Timeline events each have their own.\n- Fields can be dropdowns, text, or links to other entries. Links show an **Open** button, and multi-links show as chips. Renaming an entry updates every field that links to it.\n- Fields can be ruled like facts. Hover a field to see its ruling dot; ruled fields show up in the Ledger and in the bible's open questions.\n- **First appears** is filled in automatically from where the entry is first mentioned in this book, and opens that scene.\n- **Category pages.** Click Characters, Places, Timeline or any other heading in the canon list to open a sortable table of every entry of that kind, with their fields, first appearance, canon facts and open items.\n- **Settings → Series → Canon fields** lets you rename, reorder, add or remove the fields for each kind of entry, set dropdown options, or go back to the defaults.\n\n### Changed\n- The compiled bible lists each entry's fields above its facts.\n- The open-item badge in the canon list counts open fields as well as open facts."
     }
   ]
 }

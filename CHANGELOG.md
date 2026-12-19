@@ -2,6 +2,22 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.16.0 — 2026-12-18 10:29 PM
+### Added
+- **Change icon**: right-click anything in the binder → **Change icon…**, click the icon above a title in Write, click a scene's icon in Plan, or Ctrl K → Change icon.
+  - **58 icons in two styles**, **Line** (thin outlines, like the rest of Quire) and **Filled** (solid and colourful), in seven groups: files & folders, books & volumes, flags, pins & markers, status, people, places & buildings, and weapons & armour.
+  - **Any colour**: your label colours, twelve swatches, or any colour at all with the **+**. Filled icons put your colour on the main part and keep the rest true to life: a red flag on a wooden pole, a sword's guard in your colour with a steel blade.
+  - **Emoji**: every standard emoji, searchable by name or keyword (fire, skull, crown…).
+  - **Letters**: up to three letters or numbers on a coloured tile, like **B2** or **IX**.
+  - **Search** across icon names and related words, and your **recent** icons at the top.
+  - Select several binder items (Ctrl or Shift click), then **Change icon…** sets them all at once.
+  - **Automatic icon** goes back to Quire's own.
+- Icons show in the binder, Plan's outline and corkboard, and above the title in Write.
+- **Label colours tint icons**: a scene's icon takes its label's colour unless you've given the icon a colour of its own. Switch it off in Settings → Appearance → Icons.
+
+### Changed
+- Scenes with no words yet have a faint, dashed page icon, so the gaps in a draft stand out.
+
 ## 0.15.1 — 2026-12-18 5:32 PM
 ### Changed
 - Release times use a 12-hour clock with a colon (4:17 PM) everywhere: the changelog, the What's new card and Settings → Updates.
