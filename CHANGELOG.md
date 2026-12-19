@@ -2,6 +2,18 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.20.0 — 2026-12-19 11:54 AM
+### Added
+- **A start-up screen.** Quire now opens on its logo and checks for a new version before anything opens for editing. If there is one, you see what's in it and choose **Update and restart** or **Not now**. If you're offline it waits at most four seconds, then opens as usual.
+- A book named when you launch Quire waits for the start-up screen, so you can't type into it while the update offer is showing.
+
+### Fixed
+- **The app icon in your app search stayed the old one.** The launcher that `distrobox-export` made is named "Quire (on ubuntu)", which 0.19.0 didn't recognise, so it never updated it, and it still pointed at the icon copied when you exported Quire. Now:
+  - Quire recognises launcher entries named like that.
+  - It brings them up to date every time it starts, not only when you pick a colorway, so you don't need to visit Settings.
+  - The launcher points straight at the icon file in your home folder, which skips the desktop's cached icons.
+  - It asks the desktop (KDE on the Deck) to reload its launchers when one changes. If your app search still shows the old book, sign out and back in once.
+
 ## 0.19.0 — 2026-12-19 10:35 AM
 ### Added
 - **Quire has an app icon**: a leather-bound book, in oxblood by default. It's in the launcher, the taskbar, the window and the start screen.

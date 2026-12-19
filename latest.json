@@ -1,10 +1,16 @@
 {
-  "version": "0.19.0",
-  "file": "editions/Quire_0.19.0_amd64.deb",
-  "sha256": "99bb829c0266fb40ea7790438a485d49fd23af1176eb14120f0b54482f216f2b",
-  "notes": "### Added\n- **Quire has an app icon**: a leather-bound book, in oxblood by default. It's in the launcher, the taskbar, the window and the start screen.\n- **Six colorways** (Settings → Appearance → **App icon**): oxblood, forest, navy, black, saddle tan and plum. Picking one:\n  - changes the window's icon straight away, and every time Quire starts after;\n  - copies that colorway into your home icon folder, which Distrobox shares with SteamOS;\n  - points Quire's launcher entries in your home folder (such as the one `distrobox-export` makes) at it.\n\n  Quire only changes launcher entries that already exist; it never makes new ones.\n- The installer includes all six colorways at every standard size, so any launcher can use them by name (`quire-forest` and so on).",
+  "version": "0.20.0",
+  "file": "editions/Quire_0.20.0_amd64.deb",
+  "sha256": "ddaef776f0d152987c778267fb8ed0c4c604e6b6cdb2866139a9335e191c949e",
+  "notes": "### Added\n- **A start-up screen.** Quire now opens on its logo and checks for a new version before anything opens for editing. If there is one, you see what's in it and choose **Update and restart** or **Not now**. If you're offline it waits at most four seconds, then opens as usual.\n- A book named when you launch Quire waits for the start-up screen, so you can't type into it while the update offer is showing.\n\n### Fixed\n- **The app icon in your app search stayed the old one.** The launcher that `distrobox-export` made is named \"Quire (on ubuntu)\", which 0.19.0 didn't recognise, so it never updated it, and it still pointed at the icon copied when you exported Quire. Now:\n  - Quire recognises launcher entries named like that.\n  - It brings them up to date every time it starts, not only when you pick a colorway, so you don't need to visit Settings.\n  - The launcher points straight at the icon file in your home folder, which skips the desktop's cached icons.\n  - It asks the desktop (KDE on the Deck) to reload its launchers when one changes. If your app search still shows the old book, sign out and back in once.",
   "date": "2026-12-19",
   "history": [
+    {
+      "version": "0.20.0",
+      "date": "2026-12-19",
+      "time": "11:54 AM",
+      "notes": "### Added\n- **A start-up screen.** Quire now opens on its logo and checks for a new version before anything opens for editing. If there is one, you see what's in it and choose **Update and restart** or **Not now**. If you're offline it waits at most four seconds, then opens as usual.\n- A book named when you launch Quire waits for the start-up screen, so you can't type into it while the update offer is showing.\n\n### Fixed\n- **The app icon in your app search stayed the old one.** The launcher that `distrobox-export` made is named \"Quire (on ubuntu)\", which 0.19.0 didn't recognise, so it never updated it, and it still pointed at the icon copied when you exported Quire. Now:\n  - Quire recognises launcher entries named like that.\n  - It brings them up to date every time it starts, not only when you pick a colorway, so you don't need to visit Settings.\n  - The launcher points straight at the icon file in your home folder, which skips the desktop's cached icons.\n  - It asks the desktop (KDE on the Deck) to reload its launchers when one changes. If your app search still shows the old book, sign out and back in once."
+    },
     {
       "version": "0.19.0",
       "date": "2026-12-19",
@@ -118,12 +124,6 @@
       "date": "2026-12-18",
       "time": "8:27 AM",
       "notes": "### Added\n- **Series and Standalone projects.** New projects start by choosing one:\n  - **Standalone book:** one book with its own canon inside its folder.\n  - **Series:** a series folder holding every book plus one shared canon. Each book has its own manuscript, notes, Book View and exports.\n- **Books in the binder.** A series shows its books at the top of the binder; click one to switch to it, or **+ Add book** to start the next one.\n- **Series details** in Settings → Series: title, subtitle, author, genre, status, planned books and premise, plus every book in reading order to rename or reorder. The canon's book names follow automatically.\n- **Make this a series.** A standalone book can become Book 1 of a new series (Settings → Series). Its folder and its canon move into a new series folder next to it; nothing else changes.\n- **ⓘ buttons** jump straight to the details: beside the book title (Book), beside the series name in the binder (Series), and beside the canon name (Canon).\n- Settings is now split into **Book**, **Series** and **Canon**.\n\n### Fixed\n- The empty-line **+** and the format bar could show on top of Settings and other pop-ups."
-    },
-    {
-      "version": "0.6.3",
-      "date": "2026-12-18",
-      "time": "8:02 AM",
-      "notes": "### Added\n- **Family trees.** Characters have Parents, Partner, Children and Siblings fields, and the Characters page has a **Family tree** view that draws every family. You only fill in one side: a parent listed on the child counts for both. Characters who are dead, petrified or hollow show faded.\n- **Place and faction trees.** Set **Part of** on a place (a district in a city, a bar in a hotel) or a faction, and the Places and Factions pages get a **Tree** view showing what sits inside what.\n- The worksheet suggests canon entries **mentioned in this chapter** that aren't on it yet; add them one at a time or all at once.\n\n### Changed\n- **The chapter worksheet is now a table** of everything tagged in that chapter, grouped by kind, with each entry's key details. It starts blank; a kind only appears once something's tagged under it. **Notes** sit below a dividing line. Click a name to open it in the canon, or take it off the worksheet with ×.\n- Clicking a chapter's name opens or closes it. The **Worksheet** tag is the button that opens its worksheet.\n- Existing worksheets carry over: tagged names become rows, and anything else written in them moves into the notes."
     }
   ]
 }
