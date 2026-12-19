@@ -2,6 +2,35 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.18.0 — 2026-12-19 9:07 AM
+### Added
+- **The icon library doubled, from 58 to 117 icons.** New ones in every group:
+  - **Files:** clipboard, paperclip, research, picture, link, bin, cabinet, sticky note.
+  - **Books:** book stack, inkwell, newspaper, decree, bookshelf, notepad, open letter, journal.
+  - **Markers:** idea, bell, award, gem, key, eye, lightning, skull.
+  - **Status:** on hold, waiting, redo, up next, rejected, approved, important, draft.
+  - **People:** woman, elder, wizard, masked, family, lovers, speaker, ghost.
+  - **Places:** temple, windmill, bridge, lighthouse, signpost, ruins, grave, city, island, well, campfire.
+  - **Weapons:** crossed swords, crossbow, mace, staff, scythe, round shield, quiver, battle axe.
+- **Book View now shows what "Made for" is making.** Before, switching between Print, Ebook and Agents changed little or nothing on screen.
+  - **Print:** your paperback, laid out as before.
+  - **Ebook:** an e-reader-sized screen with no page numbers, running heads or blank pages.
+  - **Agents:** standard manuscript format: Letter pages, 12 pt, double-spaced, ragged right, "Surname / TITLE / page" on every page, chapters a third of the way down, # between scenes, and a cover sheet with your contact details (from Compile) and word count.
+  - A label at the left of Book View's toolbar says which one you're looking at; click it to change. Print check only shows for Print, and the PDF button saves whichever one you're looking at.
+
+### Changed
+- **Redrawn icons:** the sword and dagger (the grip now lines up with the blade), the armour (a breastplate with shoulder plates), the spire (a steeple on a building) and the tent (with an open flap, instead of a triangle in a triangle).
+- **Emoji your computer can't draw are hidden.** Emoji newer than your system's emoji font used to show as empty boxes, or as two emoji side by side. Quire now tests each one against your font.
+- **Letter icons are tags that grow with the letters**, so three characters like **CH1** are readable in the binder.
+- **Icons are slightly larger** in the binder, Plan and Canon.
+- **The picker's colours are one tidy row** of same-size circles: none, twelve colours, and any colour you like. Label colours left the row; they still tint icons automatically. Picking a colour keeps your cursor in the search or letters box.
+- **"Automatic icon" is now "Remove this icon"**, shown only when there's an icon to remove. It explains that Quire goes back to its usual folder or page icon.
+- The letters hint gives a three-character example (CH1, B2 or IX).
+- **Properties → General is clearer for a series:**
+  - Each section says what it covers: "Writing in “Tester”", "Chapters and scenes in “Tester”", and "Canon · shared by all of Big Tester".
+  - A line at the top explains that the sections describe the book that's open.
+  - History lists when the series and the book were started.
+
 ## 0.17.0 — 2026-12-18 10:38 PM
 ### Added
 - **Your own pictures as icons**: Change icon → **Pictures** → **Add picture…**. Portraits, sigils, maps, any picture.
