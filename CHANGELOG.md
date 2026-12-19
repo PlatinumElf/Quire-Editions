@@ -2,6 +2,18 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.17.0 — 2026-12-18 10:38 PM
+### Added
+- **Your own pictures as icons**: Change icon → **Pictures** → **Add picture…**. Portraits, sigils, maps, any picture.
+  - Each one is copied into an **Icons** folder in your series (or your book, if it's not in a series), so it travels with backups and Dropbox, and every book in the series can use it.
+  - Pictures are shrunk to icon size as they're added. Near-square ones (portraits) are cropped square; wide or tall ones (sigils, banners, maps) are fitted whole, never cut off.
+  - Add one and it's used straight away. Add several and they wait in the grid to be picked.
+- **Icons on Canon entries**: right-click an entry in the Canon list, or click the icon beside an entry's name, to give it any icon: library, emoji, letters or a picture. Icons show in the Canon list, on the entry's page and in the Characters, Places and other tables. Entries without one get a faint icon for their type.
+- **Faction sigils**: a faction's icon shows on its box in the hierarchy chart and beside its name on the Factions page.
+
+### Changed
+- The Change icon window has a fourth tab, **Pictures**, and serves Canon entries as well as binder items.
+
 ## 0.16.0 — 2026-12-18 10:29 PM
 ### Added
 - **Change icon**: right-click anything in the binder → **Change icon…**, click the icon above a title in Write, click a scene's icon in Plan, or Ctrl K → Change icon.
