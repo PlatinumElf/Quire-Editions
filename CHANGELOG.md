@@ -2,6 +2,37 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.21.0 — 2026-12-19 10:09 PM
+### Fixed
+- **Closing Quire while saves are failing no longer loses your words.** If the book's folder stops taking saves (a removed SD card, a full drive, a moved folder), Quire now keeps trying on its own every few seconds. If you close it while words are still unsaved, it stays open and offers to **try again**, **save a copy elsewhere** as plain text, or close anyway.
+- **Duplicating a chapter no longer overwrites the original's worksheet.** The copy used to share the original's worksheet file. Books that already have such a copy are repaired when you open them.
+- **Undo after Replace all no longer throws away newer writing.** Undo now only restores documents you haven't touched since the replacement; the rest keep your newer words, and their earlier versions are still in History.
+- **Renaming a canon entry keeps its links working.** Every `[[link]]` to the old name, in scenes, worksheets and other entries, in every book of the series, now points to the new name. What the reader sees stays the same: `[[Mara]]` becomes `[[Mara Vell|Mara]]`.
+- **Quire no longer deletes an update it couldn't install.** At start-up it used to clear every Quire installer from Downloads, including one left there for the Update Quire launcher. It now only removes versions at or below the one running.
+- **Trashing the scene you're writing in opens the one above it**, instead of leaving the editor blank while the binder and inspector moved on.
+- The **Compile** dialog no longer runs off its right edge.
+- **Book View's toolbar** no longer collides with itself in narrower windows; the chapter name gives way first.
+- A **long book title** no longer slides under the view buttons; it ends in "…" and shows in full on hover.
+- **Long names** end in "…" in Plan and on cards instead of being cut mid-letter, and a long canon entry name now wraps onto a second line.
+- **Canon's entry form** no longer squashes its fields in narrow windows, and its tables show a soft shadow when there are more columns to scroll to.
+- Mentioned-in previews no longer show link brackets.
+
+### Changed
+- **The window opens in your theme.** It stays hidden until Quire has drawn itself, so a night theme no longer opens on a flash of cream.
+- **The start-up screen** eases up to make room when it offers an update, instead of jumping.
+- **Canon** has its own colour in the top bar, so it stands apart from Plan, Write and Book.
+- **In Canon, the binder button hides the entry list and the right-panel button hides Mentioned in and History**, the same as in Write.
+- **Right-clicking a canon entry** opens a full menu: Open, Rename, Duplicate, Change icon… and Delete….
+- **The Worksheet tag in the binder is now a small mark**, so chapter names keep their room. It's stronger once the worksheet has something in it.
+- **Grey hint text is easier to read** in every theme: word counts, hints and labels now meet the usual contrast for small text.
+- **Keyboard focus stays inside an open dialog**; Tab and Shift+Tab cycle through its controls instead of the dimmed screen behind it.
+- **Save warnings are red** in every theme, and say what's wrong in plain words instead of a system error code.
+- **Replace all no longer counts as writing** in today's word count.
+- The version name box in History reads "Name it (optional)", so it fits.
+
+### Removed
+- The "A writing studio for long work" line on the start screen.
+
 ## 0.20.0 — 2026-12-19 11:54 AM
 ### Added
 - **A start-up screen.** Quire now opens on its logo and checks for a new version before anything opens for editing. If there is one, you see what's in it and choose **Update and restart** or **Not now**. If you're offline it waits at most four seconds, then opens as usual.
