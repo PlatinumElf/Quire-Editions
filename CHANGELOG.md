@@ -2,6 +2,44 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.22.0 — 2026-12-22 7:26 PM
+### Added
+- **Pages turn like paper in Book View.** Next and previous (arrow keys, the scroll wheel, the arrow buttons) bend the page over at a fold that follows its corner, with a soft shadow under the fold. **Drag any outer corner** to turn a page by hand; let go early and it falls back. The **Pages** menu has a switch to turn the animation off and an optional **soft page sound** (off unless you turn it on). Jumps from the binder, contents or slider are instant.
+- **Heading styles.** Page Setup → **Headings** sets chapter titles and the headings inside scenes separately: bold, italic, small caps, underline, a font and a size. They apply everywhere at once: the editor, Book View, the PDF, EPUB and the Book Word and ODT files.
+- **Skin tones** for people icons and emoji, picked from a row in the icon picker.
+- **A status bar** along the bottom with the book's word count, a bar toward your target, today's words and the save state.
+- **Resize the side bars**: drag the inner edge of the binder or the right-hand panel; double-click puts it back. Quire remembers the size.
+- **Resize a split editor**: drag the divider between the two halves; double-click evens it out.
+- **"Can be a POV"** tick on character pages. Only ticked characters (or ones whose Role is POV) are offered as a scene's POV, in the right-hand panel and in Plan.
+- **Make a missing entry from any link field.** Type a name that isn't in the canon yet and Quire offers to make it a character, place or faction (whichever that field takes).
+- **New project… and Open another project…** in the project menu and the command menu, so you can start or switch books with one open.
+- **Delete Notes** from its right-click menu: its pages go to the Trash in a Notes folder, and right-clicking the Trash brings Notes back. Manuscript can't be deleted.
+
+### Changed
+- **Markdown never shows while you write.** Bold looks bold and small caps look like small caps, with no codes appearing when the cursor goes inside. Backspace and Delete beside formatting edit the words, never the hidden code, and deleting the last letter of bold text removes the bold cleanly.
+- **Emoji and people pictures come from Twemoji**, so they look the same on every computer and none come apart or go missing. The Emoji tab shows only what draws properly.
+- **Canon entries are laid out as a profile**: a details box and a people (or connections) box, each with a coloured title bar and compact "label: value" rows, in one centred column with a smaller title.
+- **The Timeline, family tree and faction charts** sit in a centred column instead of hugging the left edge.
+- **Canon's list matches the binder**: the same row spacing, icons and headings, tinted in the Canon colour with a stripe down its edge.
+- **Book View ends in two actions, Print… and Export….** Print check moved into Page Setup, and the button showing what the book is made for is gone (it's in Page Setup too). **Compile is now called Export** everywhere.
+- **The open view (Plan, Write or Book)** wears the same glass look as the Canon button in the XP themes, with no yellow underline.
+- **Every add button** is one dashed style, worded "+ Add …".
+- **Every X is the same plain grey cross.**
+- **Enter finishes writing in any text box** (comments, notes, settings); Shift+Enter starts a new line.
+- **Clicking a chapter's worksheet tag again closes it** and goes back to the scene you were on. The chapter name no longer turns bold while the worksheet is open.
+- **Toggle buttons' hover text says what a click will do** (Show/Hide, Open/Close) for the binder, the right-hand panel, Find, whole-chapter view and the worksheet tag.
+- **Plan's outline** stops at a readable width on wide windows, and its title column no longer stretches.
+- **Properties** shows the Quire icon you picked.
+- **Redrawn icons**: the mace, staff, ruins and city, the any-colour swatch, and the + beside an empty line. The "Binder" heading is gone.
+- **Controlled by** also takes places.
+
+### Fixed
+- **Small caps (and bold, italic, strike) on a heading no longer break it into raw code.** Formatting now wraps each line separately and never swallows the heading marks or the line break.
+- **Mentioned-in previews** (and the Ledger and Timeline) read as the page does, line breaks kept, with no Markdown codes.
+- **The hooded figure** is an empty hood again, not a face.
+- **Changing a canon fact's mark** no longer leaves a stray cursor where the mark was, and every mark is the same size in the same place.
+- The Timeline no longer shows two different add buttons at once.
+
 ## 0.21.0 — 2026-12-19 10:09 PM
 ### Fixed
 - **Closing Quire while saves are failing no longer loses your words.** If the book's folder stops taking saves (a removed SD card, a full drive, a moved folder), Quire now keeps trying on its own every few seconds. If you close it while words are still unsaved, it stays open and offers to **try again**, **save a copy elsewhere** as plain text, or close anyway.
