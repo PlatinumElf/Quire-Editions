@@ -2,6 +2,18 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.22.1 — 2026-12-22 8:54 PM
+### Changed
+- **Page turns are lighter and plainer.** While a page turns, Quire now draws only the pages involved instead of the whole book underneath, so the turn should run more smoothly on slower machines. The shine on the turning page is gone; a soft shadow under the fold is all that's left.
+- **Grab a page anywhere along its outer quarter** to turn it by hand. It's picked up at the edge, level with where you grabbed. The turn starts once you move a little, so clicking or double-clicking text there still works.
+- **One design scale for the whole app.** Corners come in three sizes (controls, cards, dialogs) instead of thirteen, and inputs, dropdowns and buttons share one height and one crisp border.
+- **The binder's new-document and new-folder buttons sit on the Manuscript line**, so there's no empty band above it.
+- **Canon's list is split into clear sections** by hairlines, with long section names kept on one line.
+- A non-character canon entry's first box is titled **Details** (it used to borrow the first word of the name).
+
+### Fixed
+- **Turning back from the last spread** no longer shows the next page's text for a moment.
+
 ## 0.22.0 — 2026-12-22 7:26 PM
 ### Added
 - **Pages turn like paper in Book View.** Next and previous (arrow keys, the scroll wheel, the arrow buttons) bend the page over at a fold that follows its corner, with a soft shadow under the fold. **Drag any outer corner** to turn a page by hand; let go early and it falls back. The **Pages** menu has a switch to turn the animation off and an optional **soft page sound** (off unless you turn it on). Jumps from the binder, contents or slider are instant.
