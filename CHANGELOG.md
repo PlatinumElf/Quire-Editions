@@ -2,6 +2,47 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.23.0 — 2026-12-23 3:43 PM
+### Added
+- **Story signals.** Quire reads each scene on your computer and suggests what it's doing: Conflict, Suspense, Discovery, Investigation, Decision, Preparation, Connection, Romance, Reflection, Introduction, Worldbuilding, Backstory, Transition or Levity. It also shows how the scene is written (dialogue, action, thought, description, summary) and how tense and emotional it runs. When a scene is hard to call it says so instead of guessing; on scenes from books it never saw, it named a type for about half and was right 92% of the time. It never writes anything, and nothing leaves your machine. Turn it on from the Inspector or Settings → Editor (a one-time 300 MB download).
+- **Views.** Pick how much of Quire you want around: Just Write (the page and Book Mode), Outliner, Worldbuilder or Everything. Switch from the menu by the book's title or the command menu, and turn any feature on or off within a View in Settings → Views. A View only hides things; whatever it hides is still in the command menu (Ctrl K). Quire asks once, the first time you open a book.
+- **Takes.** Write a scene another way without losing what you have. The pill under a scene's title starts a new take from a copy or a blank page; switch between takes, compare any two word by word, rename them, and keep the winner. The take in use is what compiles. Takes you remove go to the scene's History.
+- **Name spotting.** Quire notices names that keep turning up in your scenes but aren't in the canon yet, and guesses whether each is a character, place or group from the words around it. Add one in a click from the Inspector or from Canon → Spotted in this book, record it as another name for an entry you already have ("Mara" for Mara Quell), or tell it that it isn't a name. A new name shows in the Inspector from its first mention; the book-wide list waits until it turns up twice. A book without a canon gets one quiet line offering to start one, which you can dismiss for good.
+- **Comments beside the text.** Comments now sit in the right margin next to the words they're about, with a fine line running to them; click one to open it. Turn the margin cards or the highlights off from the Comments tab or the command menu.
+- **Tabs** along the top of each pane for the scenes you have open, and a one-line trail showing where the scene sits in the book.
+- **When two canon entries share a name**, clicking it asks which one you mean.
+- **A signal strip** beside each paragraph in the left margin, coloured by what the paragraph is doing. Turn it off in Settings → Editor.
+- **Two kinds of break inside a scene:** a scene break (Ctrl Enter) and a time skip (Ctrl Shift Enter), both in the + menu. Choose how each looks in Page Setup → Breaks: three asterisks, ⁂, ❦, #, dots, a short rule or blank space. The editor, Book Mode and every export follow.
+- **Import a manuscript** (project menu → Import a manuscript…): Word, ODT, Markdown, RTF, EPUB or HTML. Headings become chapters and scenes; italics, bold and small caps come along.
+- **Undo after Move to Trash**, in the message that appears.
+- **Open where you left off:** Quire reopens the last book at the scene you were on. Turn it off in Settings → Editor → Starting up.
+- **Item** is a new kind of canon entry (weapons, heirlooms, artifacts), with Owner, Where it is, Origin and What it does.
+- **Rename the canon's kinds for your series** in Settings → Canon → Kinds (Groups → Houses, Lore → Magic).
+- **Story role** on character sheets: Protagonist, Antagonist, Deuteragonist, Mentor, Love interest, Foil, Supporting, Minor.
+- **Point of view** is a Yes/No row on the character sheet, in place of the "Can be a POV" tick.
+- **Links to the family tree and the hierarchy** from character and group pages.
+- **Tip cards** that explain a feature the first time you meet it; Settings → Editor → Show tips again.
+- Plan remembers its filters for each book.
+
+### Changed
+- **The corkboard is roomier:** bigger cards with a number, the scene's opening lines when there's no synopsis, what the scene is doing (with signals on), and a bar for its length against the chapter's longest scene. Scenes are grouped under their part and chapter.
+- Book View is now called Book Mode.
+- Canon kinds have universal names: Character, Place, Group, Item, Lore, Creature, Event. Status and story role options no longer assume one book's world.
+- Settings pages share one clean layout: hairline-separated groups, labels with their values on the right.
+- The Inspector's POV, Status and Label sit in tidy rows with hairlines between.
+- Segmented controls (Table / Family tree, This scene / Whole book…) fill the chosen option inside the group, with no stray outline.
+- The binder's new-document and new-folder buttons have their own slim row above Manuscript instead of sitting on it.
+- Book Mode: grab anywhere on a page's outer half to turn it, and the page edge moves with your hand from where you grabbed.
+- The XP Properties tabs use your theme's colour instead of orange.
+- Exports and backups no longer freeze the window while they run.
+
+### Fixed
+- Headings broken by small caps in versions before 0.22 are repaired when the book opens.
+- A scene whose file has gone missing from the book's folder now says so when the book opens, instead of quietly opening empty.
+
+### Removed
+- Emoji from the Icons tab. It holds drawn icons only.
+
 ## 0.22.1 — 2026-12-22 8:54 PM
 ### Changed
 - **Page turns are lighter and plainer.** While a page turns, Quire now draws only the pages involved instead of the whole book underneath, so the turn should run more smoothly on slower machines. The shine on the turning page is gone; a soft shadow under the fold is all that's left.

@@ -1,0 +1,30 @@
+{
+ "version": "sense-1",
+ "files": [
+  {
+   "name": "libonnxruntime.so",
+   "sha256": "3da6146e14e7b8aaec625dde11d6114c7457c87a5f93d744897da8781e35c673",
+   "size": 21042416
+  },
+  {
+   "name": "tokenizer.json",
+   "sha256": "1744d92e895e069643a9376552d64f45ce740b5c9d63d9c5e14976eb34f97ce1",
+   "size": 8340128
+  },
+  {
+   "name": "meta.json",
+   "sha256": "711ee1ff31d6d54be24835282d1549b70b74b654eaa2ff36614a477a6470676c",
+   "size": 1181276
+  },
+  {
+   "name": "model.onnx",
+   "sha256": "3b191a34dcb882ddc87f6bb6a2ee3e0b4c74155ce8fa13d8367ee5459c6490c4",
+   "size": 270760215,
+   "parts": [
+    "model.onnx.000",
+    "model.onnx.001",
+    "model.onnx.002"
+   ]
+  }
+ ]
+}
