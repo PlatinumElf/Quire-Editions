@@ -2,6 +2,43 @@
 
 Every released version, newest first. Changes are grouped as **Added**, **Changed**, **Fixed** and **Removed**.
 
+## 0.24.0 — 2026-12-24 11:33 AM
+### Added
+- **A design language.** Quire now follows one set of rules everywhere: five text sizes instead of about thirty, one row height, one button style for each job, boxes for sections, and sentence-case headings. You'll see it most on character sheets, Settings, the inspector and the binder.
+- **Character sheets, rebuilt.** Each section is a box; every row has its label on the left and its value as a chip; an empty row shows a faint "Add…" you can type straight into. Each row has a ⋯ menu: hide it on this entry, move it, or rename it for every entry of that kind. Hidden rows come back from the entry's own menu.
+- **Turn icons off by kind** in Settings → Canon → Kinds, and the name moves over.
+- **Canon fields in a window of its own,** with the kinds listed on the left so nothing moves as you switch, and a line under each row saying what it holds. Open it from Settings → Canon or an entry's menu.
+- **Quire's own confirm window** for deleting permanently, emptying the Trash, restoring a backup and importing. Each one says where your words still are.
+- **Canon has a Trash.** Move to Trash takes an entry off the list with an Undo; open the Trash at the bottom of the Canon list to restore it or delete it permanently.
+- **Focus in Book Mode.** The Focus button (or F11) shows just the pages, full screen. Esc leaves.
+- **Pacing** (Plan → Pacing). The whole manuscript runs left to right, each scene as wide as it is long, with chapters marked. With story signals on, a colored band shows what each scene is doing, and two lines trace its tension and emotion. Hover a scene for details; click to open it.
+- **Your own call on a scene.** Click "Reads as" in the Inspector to say what a scene is really doing. Your call is kept with the scene and wins everywhere.
+- **Four times the icons:** about 400, in new groups for nature, creatures, magic, items, everyday things, food, travel, time, symbols, science and the arts, each in line and filled styles. Jump to a group from the Icons tab.
+- **Open buttons** beside each name on a chapter's worksheet.
+
+### Changed
+- **No bottom bar.** The word count sits quietly in the corner of the page (click it for your writing stats), and saving only speaks up when something goes wrong.
+- **Tabs are words with an underline** everywhere except Plan · Write · Book.
+- **Messages** use your theme's colors, bottom center, with Undo in the accent color.
+- **The inspector** puts each label above its value; Status and Label are chips; Include in compile is a switch.
+- **The binder** has guide lines at every level, sentence-case section names, and right-click menus with icons and shortcuts. Canon's right-click menu has icons too.
+- **Labels** on entries and in forms are bold and in the accent color, with a colon.
+- **Warning Red** is a true alarm red, kept clearly apart from your theme's accent, for anything that removes, unlinks or deletes.
+- **On/off settings are switches,** POV on a character sheet included. POV is called POV everywhere.
+- Buttons come in three weights: the main action filled, the second tinted, Cancel plain.
+- A character's **Affiliation** offers groups only; a place's **Controlled by** offers groups and characters; a place's Kind is now **Sort of place**.
+- One word for each thing, everywhere: versions (Save a version), Restore, Group, also called, Focus, Print, Compile, + Scene / + Chapter / + Event for adding one more, and Create for big starts (Create project, Create Book, Create Series, Create series canon). American spelling throughout, and shortcuts read like Ctrl Shift O.
+- Book Mode has no binder; it's for the book as a whole.
+- Switching books no longer flashes the start screen.
+- Dark icons stay visible on dark themes; Torch, Match, Halberd and Library were redrawn; swords and daggers are larger; the shield and gravestone use plain marks.
+
+### Removed
+- The pop-up over a new scene about the + button.
+- People icons are no longer offered in the Icons tab. Anything already using one keeps it. Emoji keep their people.
+
+### Fixed
+- Labels on character sheets line up with what's beside them (POV sat too high).
+
 ## 0.23.0 — 2026-12-23 3:43 PM
 ### Added
 - **Story signals.** Quire reads each scene on your computer and suggests what it's doing: Conflict, Suspense, Discovery, Investigation, Decision, Preparation, Connection, Romance, Reflection, Introduction, Worldbuilding, Backstory, Transition or Levity. It also shows how the scene is written (dialogue, action, thought, description, summary) and how tense and emotional it runs. When a scene is hard to call it says so instead of guessing; on scenes from books it never saw, it named a type for about half and was right 92% of the time. It never writes anything, and nothing leaves your machine. Turn it on from the Inspector or Settings → Editor (a one-time 300 MB download).
